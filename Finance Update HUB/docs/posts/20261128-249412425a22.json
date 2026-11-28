@@ -1,0 +1,78 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Notification",
+ "headline": "RBI consolidates 25 card circulars into Digital Payments (Card-based transaction) Directions, 2026",
+ "reference": "RBI/DPSS/2026-27/477 CO.DPSS.POLC.No.S910/02-14-001/2026-2027",
+ "issued_on": "November 27, 2026",
+ "effective_from": "November 27, 2026 (immediately from date of issuance)",
+ "format": "table",
+ "summary_points": [
+  "RBI has integrated 25 earlier circulars on card payments into one set of Directions under Section 18 read with Section 10(2) of the PSS Act, 2007.",
+  "Directions apply to payment system providers and participants, including banks and non-banks, and are effective immediately.",
+  "Earlier circulars are repealed, but approvals and actions taken under them remain valid and are deemed granted under the new Directions."
+ ],
+ "table": {
+  "columns": [
+   "Area",
+   "Key provision"
+  ],
+  "rows": [
+   [
+    "Card standards",
+    "All credit, debit and PPI cards must be EMV chip cards; card-present infrastructure to be EMV compliant and enabled for PIN/biometric AFA"
+   ],
+   [
+    "Domestic acquiring",
+    "Acquisition via a bank in India and settlement only in Indian currency for domestic purchases"
+   ],
+   [
+    "Card networks",
+    "Credit card issuers cannot restrain use of other networks; eligible customers get a choice of network at issue or next renewal"
+   ],
+   [
+    "Network choice exemption",
+    "Choice option not applicable to issuers with 10 lakh or fewer active cards; no exemption for own-network issuers"
+   ],
+   [
+    "Contactless AFA",
+    "AFA relaxed for contactless card-present transactions up to ₹5,000 per transaction; not for ATM or CNP"
+   ],
+   [
+    "Card controls",
+    "Cards enabled only for contact-based use in India at issue; CNP, international and contactless usage to be enabled by customer"
+   ],
+   [
+    "Tokenisation",
+    "Chapter IV covers device tokens, Card-on-File tokens and tokenisation through card issuing banks"
+   ],
+   [
+    "Card data",
+    "Restriction on storage of actual card data and MDR for debit cards are consolidated in Chapter V"
+   ]
+  ]
+ },
+ "who_is_affected": "Banks, card issuers, card networks, acquirers, payment aggregators, PPI issuers and merchants handling card payments.",
+ "action_required": "Review internal policies and agreements against the consolidated Directions, especially EMV, network choice, card controls and tokenisation requirements, and refer to the full text for details.",
+ "social": {
+  "linkedin": "RBI has issued the Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026, consolidating 25 earlier circulars on card payments into a single rulebook.\n\nIssued on November 27, 2026 under Section 18 read with Section 10(2) of the Payment and Settlement Systems Act, 2007, the Directions are effective immediately.\n\nKey areas covered:\n- EMV chip card standards and PIN/biometric AFA at card-present terminals\n- Domestic acquiring through Indian banks with settlement in INR\n- Multiple card network choice for credit card issuers (with exemptions)\n- AFA relaxation for contactless card-present transactions up to ₹5,000\n- Customer card controls, tokenisation and restriction on storage of card data\n\nOlder circulars stand repealed, though approvals and actions under them continue to be valid.\n\nBanks, non-bank payment system providers and participants should map their current practices against the new Directions.\n\nPlease verify with the official RBI source before acting.",
+  "x": "RBI consolidates 25 card payment circulars into the Digital Payments (Card-based transaction) Directions, 2026, effective immediately. Covers EMV, tokenisation, card controls, contactless ₹5,000 AFA relaxation. Read more.",
+  "instagram": "💳 Big update from RBI!\n\nAll 25 card payment circulars are now merged into one: the Digital Payments (Card-based transaction) Directions, 2026.\n\n✅ EMV chip cards for all credit, debit and PPI cards\n✅ Contactless AFA relaxation up to ₹5,000\n✅ Choice of card network for credit card customers\n✅ Tokenisation and card data storage rules in one place\n\nEffective immediately from November 27, 2026.\n\nFinance teams, time to check your card policies! 📋",
+  "whatsapp": "*RBI: Card-based transaction Directions, 2026*\n\nRBI has merged 25 card circulars into one set of Directions, effective 27 Nov 2026. Covers EMV chips, card network choice, contactless AFA relaxation up to ₹5,000, card controls and tokenisation. Banks and payment providers should review compliance. Verify with RBI's website.",
+  "hashtags": [
+   "#RBI",
+   "#DigitalPayments",
+   "#CardPayments",
+   "#Tokenisation",
+   "#PaymentSystems",
+   "#Banking",
+   "#Compliance"
+  ]
+ },
+ "id": "20261128-249412425a22",
+ "created_at": "2026-11-28T20:25:50+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13760&Mode=0",
+ "source_title": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}
