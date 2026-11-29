@@ -1,0 +1,45 @@
+{
+ "relevant": true,
+ "regulator": "Supreme Court",
+ "category": "Judgment",
+ "headline": "SC: No interest on refund of reversed CENVAT credit if refund paid within 3 months of claim",
+ "reference": "CGST and Central Excise Commissioner, Indore v. Indore Treasure Market City Pvt. Ltd., Supreme Court of India, Civil Appeal arising out of SLP (C) No. 576 of 2025, 2026 INSC 1292, decided 28.11.2026",
+ "issued_on": "2026-11-28",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: whether the assessee could claim interest on refund of CENVAT credit reversed 'under protest' after a belated appeal succeeded.",
+  "Held: Section 11BB of the Central Excise Act, 1944 gives interest only if refund is delayed beyond three months from the application; here it was sanctioned within that time.",
+  "The assessee reversed credit in 2015 but appealed only in February 2020; the Court held this delay was attributable to the assessee.",
+  "The Court rejected treating the amount as an investigation deposit or an appeal pre-deposit, as no appeal was pending when the credit was reversed.",
+  "CESTAT's 12% interest award and the Madhya Pradesh High Court's order were set aside and the Revenue's appeal was allowed."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Assessees claiming interest on refunds of duty or reversed CENVAT credit after belated appeals, and the Revenue officers who handle such refund claims.",
+ "action_required": "Review pending interest claims on refunds, check the timeline from the refund application against the three-month limit in Section 11BB, and file appeals promptly instead of relying on reversal 'under protest'.",
+ "social": {
+  "linkedin": "The Supreme Court has held that an assessee is not entitled to interest on a refund of CENVAT credit it reversed under protest, where it filed its appeal years late and the refund was paid within three months of the application.\n\nThe assessee reversed credits of about ₹10 crore in 2015 but appealed only in February 2020. After CESTAT allowed the appeal in 2021, the refund of ₹7,15,09,643 was sanctioned within the three-month window of Section 11BB of the Central Excise Act, 1944.\n\nCESTAT had granted 12% interest, treating the amount as an investigation deposit or an appeal pre-deposit. The Madhya Pradesh High Court agreed. The Supreme Court said both misread the facts: the cited cases dealt with deposits made during investigation, and no appeal was pending in 2015, so there was no pre-deposit.\n\nKey takeaways:\n- Interest under Section 11BB runs only after three months from the refund application.\n- Reversing credit 'under protest' does not by itself make the amount a pre-deposit.\n- Delay in appealing can defeat a claim for interest.\n\nPlease verify with the official judgment before relying on this update.",
+  "x": "Supreme Court: No interest on refund of CENVAT credit reversed 'under protest' when the appeal was filed 6 years late and the refund was paid within 3 months of the claim (Sec 11BB). CESTAT and MP HC orders set aside. Read more.",
+  "instagram": "⚖️ Supreme Court update!\n\nCan you claim interest on a refund after reversing CENVAT credit 'under protest'? Not always.\n\n📌 The assessee reversed credit in 2015 but appealed only in 2020.\n📌 The refund came within 3 months of the application.\n📌 Section 11BB interest did not arise.\n\nThe Court set aside the 12% interest awarded by CESTAT and the MP High Court. 🚫\n\nLesson: appeal on time and track refund timelines. ⏱️\n\nCheck the full judgment for details.",
+  "whatsapp": "*Supreme Court: no interest on delayed-appeal refund*\n\nCGST & Central Excise Commissioner, Indore v. Indore Treasure Market City (2026 INSC 1292): refund of reversed CENVAT credit was paid within 3 months of the application, so no interest under Sec 11BB. The 12% interest award was set aside. Please verify with the judgment.",
+  "hashtags": [
+   "#SupremeCourt",
+   "#CENVAT",
+   "#CentralExcise",
+   "#ServiceTax",
+   "#Refund",
+   "#Section11BB",
+   "#IndirectTax",
+   "#CESTAT"
+  ]
+ },
+ "id": "20261129-2385c0851704",
+ "created_at": "2026-11-29T10:46:08+00:00",
+ "source_url": "https://indiankanoon.org/doc/137122083/",
+ "source_title": "Cgst And Central Excise vs M/S Indore Treasure Market City Pvt Ltd on 28 November, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}
