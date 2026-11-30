@@ -1,0 +1,72 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI: Non-food bank credit grew 19.3% y-o-y in October 2026",
+ "reference": "Press Release 2026-2027/1594",
+ "issued_on": "2026-11-30",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "Non-food bank credit grew 19.3% y-o-y in the fortnight ended October 31, 2026, against 11.1% a year earlier.",
+  "Data covers 41 select SCBs, which account for about 95% of total non-food credit by all SCBs.",
+  "Services led sectoral growth at 24.3%, followed by agriculture at 17.6% and industry at 18.1%.",
+  "Last reporting fortnight is now the last day of the month under the Banking Laws (Amendment) Act 2025, from December 31, 2025."
+ ],
+ "table": {
+  "columns": [
+   "Sector",
+   "Oct 2026 y-o-y",
+   "Year-ago y-o-y"
+  ],
+  "rows": [
+   [
+    "Non-food bank credit",
+    "19.3%",
+    "11.1%"
+   ],
+   [
+    "Agriculture and allied",
+    "17.6%",
+    "8.9%"
+   ],
+   [
+    "Industry",
+    "18.1%",
+    "9.9%"
+   ],
+   [
+    "Services",
+    "24.3%",
+    "13.4%"
+   ],
+   [
+    "Personal loans",
+    "15.1%",
+    "13.7%"
+   ]
+  ]
+ },
+ "who_is_affected": "Banks, NBFCs, lenders, credit analysts and finance teams tracking credit trends and sectoral lending.",
+ "action_required": "No compliance action; review the RBI statements for sector-wise detail when assessing credit and funding plans.",
+ "social": {
+  "linkedin": "RBI has released its Sectoral Deployment of Bank Credit data for October 2026.\n\nNon-food bank credit grew 19.3% year-on-year, compared with 11.1% in the same period last year.\n\nKey sector trends:\n- Agriculture and allied activities: 17.6% (8.9% a year ago)\n- Industry: 18.1% (9.9%)\n- Services: 24.3% (13.4%), supported by NBFCs, trade, commercial real estate, transport operators and professional services\n- Personal loans: 15.1% (13.7%)\n\nWithin personal loans, vehicle loans kept double-digit growth and advances against fixed deposits accelerated, while gold loans, housing and education loans decelerated but stayed strong.\n\nA methodology note: from December 31, 2025, the last reporting fortnight is defined as the last day of the month under the Banking Laws (Amendment) Act 2025, so y-o-y comparisons mix end-of-month and old fortnight data.\n\nThe data covers 41 select SCBs, about 95% of non-food credit.\n\nPlease verify details with the official RBI press release (2026-2027/1594) before relying on them.",
+  "x": "RBI: Non-food bank credit grew 19.3% y-o-y in Oct 2026 (11.1% a year ago). Services up 24.3%, industry 18.1%, agriculture 17.6%, personal loans 15.1%. Read the full release on rbi.org.in.",
+  "instagram": "📊 Bank credit is booming!\n\nRBI's October 2026 data shows non-food bank credit up 19.3% y-o-y (vs 11.1% last year).\n\n🏭 Industry: 18.1%\n🌾 Agriculture: 17.6%\n💼 Services: 24.3%\n🏠 Personal loans: 15.1%\n\nServices led the pack, with NBFCs, trade and commercial real estate growing strongly.\n\nCheck the official RBI release for full details. ✅",
+  "whatsapp": "*RBI: Sectoral Deployment of Bank Credit – Oct 2026*\n\nNon-food bank credit up *19.3%* y-o-y (11.1% last year).\nServices 24.3%, Industry 18.1%, Agriculture 17.6%, Personal loans 15.1%.\n\nSee RBI Press Release 2026-2027/1594 for details.",
+  "hashtags": [
+   "#RBI",
+   "#BankCredit",
+   "#Banking",
+   "#NBFC",
+   "#Economy",
+   "#SectoralCredit"
+  ]
+ },
+ "id": "20261130-5f1818d98e2d",
+ "created_at": "2026-11-30T12:00:11+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074",
+ "source_title": "Sectoral Deployment of Bank Credit – October 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

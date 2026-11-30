@@ -1,0 +1,72 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI: NBFC credit grew 15.6% y-o-y in October 2026; retail loans up 21.2%",
+ "reference": "Press Release: 2026-2027/1595",
+ "issued_on": "30 November 2026",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "NBFC credit grew 15.6% y-o-y in October 2026, against 13.4% a year ago.",
+  "Agriculture, services and retail segments accelerated, while industry credit growth slowed to 7.5%.",
+  "Within retail, housing loans, gold loans and vehicle loans saw an uptick; data is provisional and sample-based."
+ ],
+ "table": {
+  "columns": [
+   "Sector",
+   "Oct 2026 (y-o-y)",
+   "Oct 2025 (y-o-y)"
+  ],
+  "rows": [
+   [
+    "Total NBFC credit",
+    "15.6%",
+    "13.4%"
+   ],
+   [
+    "Agriculture & allied",
+    "15.2%",
+    "7.1%"
+   ],
+   [
+    "Industry",
+    "7.5%",
+    "9.1%"
+   ],
+   [
+    "Services",
+    "19.8%",
+    "16.5%"
+   ],
+   [
+    "Retail loans",
+    "21.2%",
+    "18.1%"
+   ]
+  ]
+ },
+ "who_is_affected": "NBFCs, HFCs, lenders, credit analysts and finance teams tracking sectoral credit trends.",
+ "action_required": "No compliance action; use the data for credit-trend analysis and refer to Statement 1 in the RBI release for details.",
+ "social": {
+  "linkedin": "RBI has released sectoral deployment of credit data for NBFCs for October 2026.\n\nKey highlights (y-o-y):\n- Overall NBFC credit growth: 15.6% (13.4% a year ago)\n- Agriculture and allied: 15.2% (7.1%)\n- Industry: 7.5% (9.1%), with infrastructure remaining subdued\n- Services: 19.8% (16.5%), led by commercial real estate, trade and transport operators\n- Retail loans: 21.2% (18.1%), with housing, gold jewellery and vehicle loans picking up\n\nThe data is provisional and based on a sample of NBFCs in the Upper and Middle Layers and HFCs, covering about 87% of total NBFC credit.\n\nFor lenders, advisers and finance teams, this offers a useful read on where credit demand is moving, particularly the shift towards retail and services.\n\nPlease verify the details with the official RBI press release (2026-2027/1595) and Statement 1.",
+  "x": "RBI: NBFC credit grew 15.6% y-o-y in Oct 2026 (13.4% a year ago). Retail loans up 21.2%, services 19.8%, industry slows to 7.5%. Read more in RBI PR 2026-2027/1595.",
+  "instagram": "📊 RBI's NBFC credit data for October 2026 is out!\n\n✅ Overall credit growth: 15.6% (vs 13.4% last year)\n🌾 Agriculture: 15.2%\n🏭 Industry: 7.5% (slower)\n🛎️ Services: 19.8%\n🛍️ Retail loans: 21.2%\n\nHousing, gold and vehicle loans all saw an uptick. 🚗🏠\n\nSwipe through and check the official RBI release for the full statement!",
+  "whatsapp": "*RBI: NBFC Sectoral Credit – Oct 2026*\nTotal NBFC credit up *15.6%* y-o-y (13.4% a year ago).\nRetail: 21.2%, Services: 19.8%, Agriculture: 15.2%, Industry: 7.5%.\nData is provisional. Ref: PR 2026-2027/1595.",
+  "hashtags": [
+   "#RBI",
+   "#NBFC",
+   "#CreditGrowth",
+   "#SectoralCredit",
+   "#RetailLoans",
+   "#Banking",
+   "#HFC"
+  ]
+ },
+ "id": "20261130-f9d762f9c133",
+ "created_at": "2026-11-30T12:00:23+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64073",
+ "source_title": "Sectoral Deployment of Credit by NBFC – October 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

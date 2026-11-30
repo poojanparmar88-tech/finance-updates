@@ -1,0 +1,63 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI notes FATF October 2026 update on high-risk and monitored jurisdictions",
+ "reference": "RBI Press Release 2026-2027/1600",
+ "issued_on": "2026-11-30",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "FATF's 30 October 2026 statement keeps DPRK, Iran and Myanmar under its Call for Action; Myanmar's status is unchanged.",
+  "FATF removed Bulgaria, Côte d'Ivoire, DR Congo and Monaco from the Increased Monitoring list.",
+  "Enhanced due diligence proportionate to risk is advised for Myanmar, without disrupting humanitarian flows, NPO activity or remittances.",
+  "RBI says the advice does not preclude legitimate trade and business transactions with these jurisdictions."
+ ],
+ "table": {
+  "columns": [
+   "FATF list",
+   "Jurisdictions / change"
+  ],
+  "rows": [
+   [
+    "Call for Action (statement of Feb 2020 remains in effect)",
+    "DPRK and Iran"
+   ],
+   [
+    "Call for Action (EDD advised)",
+    "Myanmar; status unchanged"
+   ],
+   [
+    "Increased Monitoring - removed on 30 Oct 2026",
+    "Bulgaria, Côte d'Ivoire, DR Congo, Monaco"
+   ],
+   [
+    "Increased Monitoring - earlier list (others)",
+    "Angola, Bolivia, Bosnia and Herzegovina, Cameroon, Haiti, Iraq, Kenya, Kuwait, Lao PDR, Lebanon, Nepal, Papua New Guinea, South Sudan, Syria, Venezuela, Vietnam, Virgin Islands (UK), Yemen"
+   ]
+  ]
+ },
+ "who_is_affected": "Banks, NBFCs and other RBI-regulated entities with AML/CFT obligations, especially those handling cross-border transactions with the listed jurisdictions.",
+ "action_required": "Update AML/CFT country-risk lists and apply proportionate enhanced due diligence for Myanmar, while continuing legitimate business with listed jurisdictions.",
+ "social": {
+  "linkedin": "RBI has issued a press release (2026-2027/1600) on the FATF plenary outcomes of 28-30 October 2026 for high-risk and other monitored jurisdictions.\n\nKey takeaways:\n\n• DPRK and Iran remain under the FATF Call for Action, as per the February 2020 statement that remains in effect.\n• Myanmar's status on the Call for Action list is unchanged. Enhanced due diligence proportionate to risk is advised, without disrupting humanitarian aid, legitimate NPO activity and remittances.\n• Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco have been removed from the Increased Monitoring list.\n• RBI clarifies that the advice does not preclude regulated entities from legitimate trade and business transactions with these jurisdictions.\n\nCompliance teams at banks, NBFCs and other regulated entities should refresh their country-risk matrices and KYC/AML screening parameters accordingly.\n\nPlease verify the details with the official RBI and FATF sources before acting.",
+  "x": "RBI notes FATF Oct 2026 update: Myanmar's Call for Action status unchanged; Bulgaria, Côte d'Ivoire, DR Congo and Monaco removed from Increased Monitoring. Update your AML risk lists. Read more.",
+  "instagram": "🌍 FATF update, noted by RBI!\n\n✅ DPRK & Iran: still under Call for Action\n✅ Myanmar: status unchanged, enhanced due diligence advised\n✅ Removed from Increased Monitoring: Bulgaria, Côte d'Ivoire, DR Congo, Monaco\n\n💡 Legitimate trade with these countries isn't barred, but AML/CFT checks matter.\n\nCompliance teams, time to refresh your country-risk lists! 📋\n\nAlways check the official RBI and FATF sources.",
+  "whatsapp": "*RBI on FATF Oct 2026 update*\n\n• DPRK, Iran, Myanmar remain under Call for Action\n• Removed from Increased Monitoring: Bulgaria, Côte d'Ivoire, DR Congo, Monaco\n• EDD advised for Myanmar\n• Legitimate trade not barred\n\nUpdate AML risk lists. Verify on rbi.org.in.",
+  "hashtags": [
+   "#RBI",
+   "#FATF",
+   "#AML",
+   "#CFT",
+   "#Banking",
+   "#Compliance",
+   "#KYC"
+  ]
+ },
+ "id": "20261130-f928d048faf7",
+ "created_at": "2026-11-30T11:59:11+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+ "source_title": "Financial Action Task Force (FATF) High risk and other monitored jurisdictions – October 28-30, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}
