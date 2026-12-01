@@ -1,0 +1,67 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI defers Emirates NBD India branches' merger with RBL Bank to April 1, 2027",
+ "reference": "Press Release: 2026-2027/1607",
+ "issued_on": "November 30, 2026",
+ "effective_from": "April 01, 2027",
+ "format": "table",
+ "summary_points": [
+  "RBI had sanctioned the amalgamation of Emirates NBD Bank (P.J.S.C.) Indian branches with RBL Bank by Order dated October 16, 2026.",
+  "The original Effective Date of amalgamation was December 01, 2026.",
+  "On the banks' request, RBI has revised the Effective Date to April 01, 2027.",
+  "All Indian branches of Emirates NBD will function as RBL Bank branches from April 01, 2027."
+ ],
+ "table": {
+  "columns": [
+   "Particular",
+   "Earlier",
+   "Revised"
+  ],
+  "rows": [
+   [
+    "Effective Date of amalgamation",
+    "December 01, 2026",
+    "April 01, 2027"
+   ],
+   [
+    "Transferor Bank",
+    "Emirates NBD Bank (P.J.S.C.) Indian branches",
+    "No change"
+   ],
+   [
+    "Transferee Bank",
+    "RBL Bank Limited",
+    "No change"
+   ],
+   [
+    "Sanction Order date",
+    "October 16, 2026",
+    "No change"
+   ]
+  ]
+ },
+ "who_is_affected": "Customers, employees and stakeholders of Emirates NBD's Indian branches and RBL Bank, along with advisers handling the amalgamation.",
+ "action_required": "Update transition timelines and customer communications to reflect April 01, 2027 as the effective date, and verify details on the RBI website.",
+ "social": {
+  "linkedin": "RBI has revised the Effective Date of the amalgamation of the Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited.\n\nBackground: RBI's Order dated October 16, 2026 sanctioned the Scheme of Amalgamation with December 01, 2026 as the Effective Date.\n\nWhat has changed: Pursuant to a request from the banks, the Effective Date has now been moved from December 01, 2026 to April 01, 2027.\n\nImpact: All Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited with effect from April 01, 2027.\n\nFor customers, staff, auditors and advisers, transition plans, system migration and communication timelines should be aligned with the revised date.\n\nSource: RBI Press Release 2026-2027/1607 dated November 30, 2026.\n\nPlease verify with the official RBI source before acting.",
+  "x": "RBI revises the effective date of amalgamation of Emirates NBD's Indian branches with RBL Bank from Dec 1, 2026 to Apr 1, 2027. Branches will operate as RBL Bank branches from that date. Read more.",
+  "instagram": "🏦 Banking update!\n\nRBI has pushed back the effective date for Emirates NBD's Indian branches merging with RBL Bank.\n\n📅 Earlier: December 1, 2026\n📅 Now: April 1, 2027\n\nFrom April 1, 2027, all Indian branches of Emirates NBD will function as RBL Bank branches.\n\nThe change comes after the banks requested it. Stay tuned for more regulatory updates! ✅",
+  "whatsapp": "*RBI: Revised effective date of amalgamation*\n\nEmirates NBD (P.J.S.C.) Indian branches will merge with RBL Bank from *April 01, 2027* (earlier December 01, 2026), on the banks' request.\n\nRef: Press Release 2026-2027/1607, Nov 30, 2026.",
+  "hashtags": [
+   "#RBI",
+   "#Banking",
+   "#RBLBank",
+   "#EmiratesNBD",
+   "#Amalgamation",
+   "#BankingRegulation"
+  ]
+ },
+ "id": "20261201-e120fca25674",
+ "created_at": "2026-12-01T02:49:43+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
+ "source_title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

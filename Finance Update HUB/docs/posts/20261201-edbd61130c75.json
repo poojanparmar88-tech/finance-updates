@@ -1,0 +1,71 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI: WALR on outstanding loans rises to 9.06% in Oct 2026; 1-yr median MCLR at 8.70%",
+ "reference": "Press Release: 2026-2027/1602",
+ "issued_on": "2026-11-30",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "RBI released data on lending and deposit rates of SCBs (excluding RRBs and SFBs) received during November 2026.",
+  "WALR on both fresh and outstanding rupee loans hardened across most sectors in October 2026.",
+  "1-year median MCLR rose to 8.70% in November 2026 from 8.55% in October 2026."
+ ],
+ "table": {
+  "columns": [
+   "Indicator",
+   "Earlier",
+   "Latest"
+  ],
+  "rows": [
+   [
+    "WALR - outstanding rupee loans",
+    "8.96% (Sep 2026)",
+    "9.06% (Oct 2026)"
+   ],
+   [
+    "WALR - fresh rupee loans",
+    "8.33% (Sep 2026)",
+    "8.45% (Oct 2026)"
+   ],
+   [
+    "1-year median MCLR",
+    "8.55% (Oct 2026)",
+    "8.70% (Nov 2026)"
+   ],
+   [
+    "WADTDR - outstanding term deposits",
+    "6.55% (Sep 2026)",
+    "6.57% (Oct 2026)"
+   ],
+   [
+    "WADTDR - fresh term deposits",
+    "5.61% (Sep 2026)",
+    "5.82% (Oct 2026)"
+   ]
+  ]
+ },
+ "who_is_affected": "Borrowers with MCLR-linked loans, depositors, banks and finance teams tracking funding costs and interest rate trends.",
+ "action_required": "Review MCLR-linked loan costs and deposit placement decisions, and check the detailed Tables 1 to 9 in the RBI release.",
+ "social": {
+  "linkedin": "RBI has released its monthly data on lending and deposit rates of scheduled commercial banks (excluding RRBs and small finance banks), dated 30 November 2026.\n\nKey highlights:\n\n- WALR on outstanding rupee loans rose to 9.06% in October 2026 from 8.96% in September.\n- WALR on fresh rupee loans rose to 8.45% from 8.33%.\n- 1-year median MCLR increased to 8.70% in November 2026 from 8.55% in October.\n- WADTDR on outstanding term deposits rose to 6.57%; on fresh deposits to 5.82% from 5.61%.\n\nRBI notes that lending rates hardened across most sectors in October 2026.\n\nFor finance teams and treasury managers, this signals a higher borrowing cost for MCLR-linked loans and slightly better deposit yields.\n\nPlease verify the details with the official RBI press release (2026-2027/1602) before acting.",
+  "x": "RBI data: 1-yr median MCLR up to 8.70% in Nov 2026 (from 8.55%). WALR on outstanding loans at 9.06% in Oct 2026; fresh loans 8.45%. Fresh deposit rate 5.82%. Read more in our update.",
+  "instagram": "📊 RBI's latest lending & deposit rate data is out!\n\n🏦 WALR on outstanding loans: 9.06% (up from 8.96%)\n🆕 WALR on fresh loans: 8.45% (up from 8.33%)\n📈 1-year median MCLR: 8.70% (up from 8.55%)\n💰 Fresh term deposit rate: 5.82% (up from 5.61%)\n\nLending rates hardened across most sectors in October 2026.\n\nBorrowers and depositors, keep an eye on your rates! Check the official RBI release for full tables.",
+  "whatsapp": "*RBI: Lending & Deposit Rates (Nov 2026)*\n\n- WALR outstanding loans: 9.06% (Oct) vs 8.96% (Sep)\n- WALR fresh loans: 8.45% vs 8.33%\n- 1-yr median MCLR: 8.70% (Nov) vs 8.55% (Oct)\n- Fresh deposit rate: 5.82% vs 5.61%\n\nSource: RBI Press Release 2026-2027/1602",
+  "hashtags": [
+   "#RBI",
+   "#MCLR",
+   "#LendingRates",
+   "#DepositRates",
+   "#Banking",
+   "#InterestRates"
+  ]
+ },
+ "id": "20261201-edbd61130c75",
+ "created_at": "2026-12-01T02:50:26+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
+ "source_title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

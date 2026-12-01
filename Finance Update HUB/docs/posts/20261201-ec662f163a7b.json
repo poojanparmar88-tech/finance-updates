@@ -1,0 +1,77 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Notification",
+ "headline": "RBI issues on-tap licensing guidelines for Urban Co-operative Banks, 2026",
+ "reference": "RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027",
+ "issued_on": "November 30, 2026",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "RBI has finalised on-tap licensing of new UCBs, reopening licensing that was paused in 2004; draft guidelines were issued on August 5, 2026.",
+  "Only credit co-operative societies with 10+ years' track record can apply, with strict capital, asset quality and governance criteria.",
+  "RBI's Internal Screening Committee evaluates applications; in-principle approval is valid for 18 months, with an appeal to the Central Board within one month."
+ ],
+ "table": {
+  "columns": [
+   "Parameter",
+   "Requirement"
+  ],
+  "rows": [
+   [
+    "Track record",
+    "Credit co-operative society existing for at least 10 years"
+   ],
+   [
+    "CRAR",
+    "Not less than 12% as on March 31 of previous FY"
+   ],
+   [
+    "Net NPA",
+    "Not more than 3% as on March 31 of previous FY"
+   ],
+   [
+    "Deposit size",
+    "At least ₹10,000 crore"
+   ],
+   [
+    "Minimum net worth",
+    "At least ₹300 crore, excluding non-banking assets"
+   ],
+   [
+    "Shareholding",
+    "No member to hold more than 5%"
+   ],
+   [
+    "Shareholder resolution",
+    "Two-thirds majority in number and value"
+   ],
+   [
+    "In-principle approval validity",
+    "18 months, or as decided by RBI"
+   ]
+  ]
+ },
+ "who_is_affected": "Large credit co-operative societies seeking conversion into Urban Co-operative Banks, existing UCBs seeking Second Schedule inclusion, and their directors and auditors.",
+ "action_required": "Eligible societies should assess themselves against the criteria and, if applying, prepare Form IIIA, the business plan and the documents listed in the Annex for submission via the PRAVAAH portal.",
+ "social": {
+  "linkedin": "RBI has issued the Urban Co-operative Banks (Licensing, Scheduling and Regulatory Classification) Guidelines, 2026, dated November 30, 2026, opening an on-tap licensing window for new UCBs.\n\nKey eligibility conditions:\n- Credit co-operative society in existence for at least 10 years\n- CRAR of at least 12% and Net NPA of not more than 3%\n- Deposits of at least ₹10,000 crore and net worth of at least ₹300 crore\n- No member holding more than 5%, with RBI assessing the fit and proper status of directors\n\nApplications go through the PRAVAAH portal with Form IIIA, a five-year business plan, a shareholder resolution and a NOC from the Registrar. In-principle approval is valid for 18 months, and appeals lie to the RBI Central Board within one month.\n\nThe guidelines also set out norms for Second Schedule inclusion of UCBs.\n\nCAs, CS and advisors working with co-operative societies should review the full text. Please verify details with the official RBI source.",
+  "x": "RBI issues UCB Licensing, Scheduling & Regulatory Classification Guidelines, 2026: on-tap licensing, 10-yr track record, ₹10,000 cr deposits, ₹300 cr net worth, CRAR 12%+. Read the circular on rbi.org.in.",
+  "instagram": "🏦 Big news for co-operative banking!\n\nRBI has issued new on-tap licensing guidelines for Urban Co-operative Banks (30 Nov 2026).\n\n✅ 10+ years as a credit society\n✅ CRAR 12%+, Net NPA up to 3%\n✅ Deposits ₹10,000 cr+, net worth ₹300 cr+\n✅ No member above 5% shareholding\n\nIn-principle approval is valid for 18 months. 📑\n\nCheck the official RBI notification for full details.",
+  "whatsapp": "*RBI: UCB Licensing Guidelines, 2026* (30 Nov 2026)\n\nOn-tap licensing for new Urban Co-operative Banks. Eligibility: 10+ years, CRAR 12%+, Net NPA ≤3%, deposits ₹10,000 cr+, net worth ₹300 cr+. In-principle approval valid 18 months. Apply via PRAVAAH. Verify on rbi.org.in.",
+  "hashtags": [
+   "#RBI",
+   "#UrbanCooperativeBanks",
+   "#BankingRegulation",
+   "#UCB",
+   "#BankLicensing",
+   "#CooperativeBanks"
+  ]
+ },
+ "id": "20261201-ec662f163a7b",
+ "created_at": "2026-12-01T02:49:10+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+ "source_title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}
