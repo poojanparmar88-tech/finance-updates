@@ -1,5 +1,65 @@
 [
  {
+  "id": "20261203-b6ea03b3be41",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Telangana HC declines writ against SCCL ₹4.07 cr penalty, bank guarantee invocation",
+  "reference": "M/s RVR - Sai Pranav (JV) v. Singareni Collieries Company Ltd, W.P. No. 5406 of 2025, Telangana High Court, 27.11.2026",
+  "issued_on": "2026-11-27",
+  "created_at": "2026-12-03T00:49:12+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261203-589138bbf68a",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Delhi HC: Increase in loans and advances is an 'asset' for ₹50 lakh test under s.149(1)(b)",
+  "reference": "Mectech Knitfabs Pvt. Ltd. vs DCIT Circle 16(1) New Delhi & Anr., W.P.(C) 488/2023, Delhi High Court, 26 November 2026",
+  "issued_on": "2026-11-26",
+  "created_at": "2026-12-03T00:48:55+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261203-f6b9b5cb3e14",
+  "regulator": "MCA",
+  "category": "Other",
+  "headline": "MCA reportedly extends annual filing deadlines for FY 2025-26",
+  "reference": "",
+  "issued_on": "2026-12-02",
+  "created_at": "2026-12-03T00:48:42+00:00",
+  "format": "summary",
+  "source_domain": "news.google.com",
+  "source_type": "news"
+ },
+ {
+  "id": "20261203-51469a5998ed",
+  "regulator": "Income Tax",
+  "category": "Notification",
+  "headline": "CBDT notifies Form 180A and Rule 288A for New Development Bank exemption",
+  "reference": "Notification No. 155/2026 (G.S.R. 1011(E)) - Income-tax (Ninth Amendment) Rules, 2026",
+  "issued_on": "27 November 2026",
+  "created_at": "2026-12-03T00:48:34+00:00",
+  "format": "summary",
+  "source_domain": "incometax.gov.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261203-b4ff154f5dfc",
+  "regulator": "RBI",
+  "category": "Press Release",
+  "headline": "RBI draft Directions: wilful defaulter threshold to rise from ₹25 lakh to ₹50 lakh",
+  "reference": "Press Release 2026-2027/1629",
+  "issued_on": "Dec 02, 2026",
+  "created_at": "2026-12-03T00:48:23+00:00",
+  "format": "table",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
   "id": "20261201-26b209d25921",
   "regulator": "RBI",
   "category": "Press Release",

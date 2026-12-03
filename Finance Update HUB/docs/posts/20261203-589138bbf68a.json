@@ -1,0 +1,43 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Delhi HC: Increase in loans and advances is an 'asset' for ₹50 lakh test under s.149(1)(b)",
+ "reference": "Mectech Knitfabs Pvt. Ltd. vs DCIT Circle 16(1) New Delhi & Anr., W.P.(C) 488/2023, Delhi High Court, 26 November 2026",
+ "issued_on": "2026-11-26",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: Whether reopening for AY 2014-15 beyond three years was valid when reasons showed no asset of ₹50 lakh or more under s.149(1)(b).",
+  "Held: The Explanation to s.149 includes 'loans and advances' in 'asset'; the rise from ₹2.92 crore to ₹5.64 crore in FY 2013-14 exceeded ₹50 lakh.",
+  "The Court upheld the s.148 notice and dismissed the writ; it declined to examine disputed facts on transactions with the three entities.",
+  "Impact: The petitioner may appeal the assessment order dated 29.05.2023 within 60 days; the merits of the additions remain open, but not the jurisdictional point."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Taxpayers facing reassessment notices for older assessment years under the extended ten-year limit, and tax practitioners advising them.",
+ "action_required": "Check the recorded reasons for any asset, including loans and advances, of ₹50 lakh or more, and file appeals on the merits within time.",
+ "social": {
+  "linkedin": "Delhi High Court on reassessment limitation: Mectech Knitfabs Pvt. Ltd. vs DCIT (26 November 2026).\n\nThe petitioner challenged a s.148 notice for AY 2014-15, arguing that the reasons recorded did not show any asset of ₹50 lakh or more, which is necessary to invoke the extended period under s.149(1)(b).\n\nThe Revenue pointed to the reasons recorded, which included an increase in short-term loans and advances from ₹2.92 crore to ₹5.64 crore in FY 2013-14.\n\nThe Court held that the Explanation to s.149 expressly includes 'loans and advances' within 'asset'. As the amount was admittedly above ₹50 lakh, the notice was within the four corners of s.149 and the writ was dismissed.\n\nThe Court also refused to go into disputed facts about transactions with certain entities. It allowed the petitioner to appeal the assessment order within 60 days, with the merits of the additions left open.\n\nTakeaway: when testing a notice under the extended limit, look closely at the full reasons recorded and not only at the headline allegations.\n\nPlease verify with the official judgment before relying on it.",
+  "x": "Delhi HC in Mectech Knitfabs: 'loans and advances' fall within 'asset' under the Explanation to s.149. A rise from ₹2.92 cr to ₹5.64 cr met the ₹50 lakh test, so the reopening notice was upheld. Read more.",
+  "instagram": "⚖️ Delhi High Court on income tax reopening\n\nCan the taxman reopen an old year, AY 2014-15, under the extended limit?\n\nThe Court said yes 👇\n📌 'Loans and advances' count as an 'asset' under s.149\n📌 Loans rose from ₹2.92 cr to ₹5.64 cr, well above ₹50 lakh\n📌 The s.148 notice was upheld and the writ was dismissed\n\nThe taxpayer can still appeal the assessment order within 60 days. The merits remain open. 🧾\n\nSave this for your next reassessment case!",
+  "whatsapp": "*Delhi HC: Mectech Knitfabs vs DCIT (26.11.2026)*\n\nAn increase in 'loans and advances' is an 'asset' under the Explanation to s.149. A rise from ₹2.92 cr to ₹5.64 cr crossed the ₹50 lakh threshold, so the reopening notice for AY 2014-15 was upheld. The writ was dismissed, and an appeal against the assessment lies within 60 days.",
+  "hashtags": [
+   "#IncomeTax",
+   "#DelhiHighCourt",
+   "#Reassessment",
+   "#Section148",
+   "#Section149",
+   "#TaxLitigation",
+   "#CBDT"
+  ]
+ },
+ "id": "20261203-589138bbf68a",
+ "created_at": "2026-12-03T00:48:55+00:00",
+ "source_url": "https://indiankanoon.org/doc/42717926/",
+ "source_title": "Mectech Knitfabs Private Limited vs Dcit Circle 16(1) New Delhi & Anr on 26 November, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}
