@@ -1,0 +1,61 @@
+{
+ "relevant": true,
+ "regulator": "Income Tax",
+ "category": "Notification",
+ "headline": "CBDT notifies transfer pricing tolerance range of 1% and 3% for AY 2026-27",
+ "reference": "Notification No. 153/2026 (S.O. 6385(E)), F. No. 500/1/2014-APA-II",
+ "issued_on": "2026-11-25",
+ "effective_from": "On publication in the Official Gazette; applies to assessments for the tax year ending 31 March 2026 (AY 2026-27)",
+ "format": "table",
+ "summary_points": [
+  "CBDT has issued the Income-tax (Removal of Difficulties) Order, 2026 under section 535 of the Income-tax Act, 2025.",
+  "If the variation between the ALP and the transaction price is within the notified range, the transaction price is deemed to be the ALP.",
+  "Wholesale trading must meet two tests: purchase cost of finished goods at 80% or more of total cost, and average monthly closing inventory at 10% or less of sales."
+ ],
+ "table": {
+  "columns": [
+   "Category",
+   "Tolerance range",
+   "Condition"
+  ],
+  "rows": [
+   [
+    "Wholesale trading",
+    "1% of transaction price",
+    "Purchase cost of finished goods is 80% or more of total trading cost"
+   ],
+   [
+    "Wholesale trading (inventory test)",
+    "1% of transaction price",
+    "Average monthly closing inventory is 10% or less of trading sales"
+   ],
+   [
+    "All other cases",
+    "3% of transaction price",
+    "Applies where the wholesale trading definition is not met"
+   ]
+  ]
+ },
+ "who_is_affected": "Taxpayers with international transactions or specified domestic transactions for AY 2026-27, and their tax and transfer pricing advisers.",
+ "action_required": "Check whether transactions qualify as wholesale trading under the two conditions, then apply the 1% or 3% range when benchmarking and filing for AY 2026-27.",
+ "social": {
+  "linkedin": "CBDT has notified the transfer pricing tolerance range for Assessment Year 2026-27 through Notification No. 153/2026 (S.O. 6385(E)) dated 25 November 2026.\n\nIssued under the Income-tax (Removal of Difficulties) Order, 2026, it applies to assessments for the tax year ending 31 March 2026.\n\nKey points:\n- 1% tolerance range for wholesale trading\n- 3% tolerance range in all other cases\n- If the variation between the ALP and the actual price is within the range, the actual price is deemed to be the ALP\n\nWholesale trading is defined by two tests: purchase cost of finished goods must be 80% or more of total trading cost, and average monthly closing inventory must be 10% or less of trading sales.\n\nThe Order is given retrospective effect, and the Explanatory Memorandum certifies that no one is adversely affected.\n\nTransfer pricing teams should review the classification of their transactions before finalising AY 2026-27 benchmarking and documentation.\n\nPlease verify the details with the official notification before acting on them.",
+  "x": "CBDT Notification 153/2026: transfer pricing tolerance range for AY 2026-27 is 1% for wholesale trading and 3% for all other cases. Wholesale trading needs 80%+ purchase cost and inventory of 10% or less of sales. Read more.",
+  "instagram": "📢 Transfer pricing update for AY 2026-27!\n\nCBDT Notification 153/2026 sets the tolerance range:\n✅ 1% for wholesale trading\n✅ 3% for all other cases\n\nWholesale trading means:\n🔹 Purchase cost of finished goods is 80% or more of total cost\n🔹 Average monthly closing inventory is 10% or less of sales\n\nWithin the range, the price you actually charged is treated as the arm's length price. 🎯\n\nCheck your transactions before you file! Please verify with the official notification.",
+  "whatsapp": "*CBDT Notification 153/2026*\n\nTransfer pricing tolerance range for AY 2026-27:\n• *1%* for wholesale trading\n• *3%* for all other cases\n\nWholesale trading: purchase cost is 80% or more of total cost, and average monthly closing inventory is 10% or less of sales.\n\nApplies to the tax year ending 31 March 2026.",
+  "hashtags": [
+   "#IncomeTax",
+   "#CBDT",
+   "#TransferPricing",
+   "#TaxUpdate",
+   "#AY2026_27",
+   "#Notification"
+  ]
+ },
+ "id": "20261204-08b89a62a927",
+ "created_at": "2026-12-04T03:25:16+00:00",
+ "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf",
+ "source_title": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year",
+ "source_domain": "incometax.gov.in",
+ "source_type": "official"
+}

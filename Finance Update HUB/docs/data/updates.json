@@ -1,5 +1,65 @@
 [
  {
+  "id": "20261204-43f8dce756dd",
+  "regulator": "RBI",
+  "category": "Press Release",
+  "headline": "RBI issues final Guidance on Regulatory Principles for Model Risk Management, 2026",
+  "reference": "RBI Press Release 2026-2027/1635",
+  "issued_on": "2026-12-03",
+  "created_at": "2026-12-04T03:25:54+00:00",
+  "format": "summary",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261204-30d0d5ab4af7",
+  "regulator": "RBI",
+  "category": "Circular",
+  "headline": "RBI exempts Micro and Small Enterprises from FERR on INR forex derivatives",
+  "reference": "RBI/2026-27/320 A.P. (DIR Series) Circular No. 30",
+  "issued_on": "December 03, 2026",
+  "created_at": "2026-12-04T03:25:42+00:00",
+  "format": "table",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261204-08b89a62a927",
+  "regulator": "Income Tax",
+  "category": "Notification",
+  "headline": "CBDT notifies transfer pricing tolerance range of 1% and 3% for AY 2026-27",
+  "reference": "Notification No. 153/2026 (S.O. 6385(E)), F. No. 500/1/2014-APA-II",
+  "issued_on": "2026-11-25",
+  "created_at": "2026-12-04T03:25:16+00:00",
+  "format": "table",
+  "source_domain": "incometax.gov.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261204-db2de1e5f2d6",
+  "regulator": "RBI",
+  "category": "Press Release",
+  "headline": "RBI to hold ₹75,000 crore 3-day VRR auction under LAF on December 4, 2026",
+  "reference": "Press Release: 2026-2027/1636",
+  "issued_on": "2026-12-03",
+  "created_at": "2026-12-04T03:25:05+00:00",
+  "format": "table",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261204-62edd24f50f1",
+  "regulator": "RBI",
+  "category": "Notification",
+  "headline": "RBI revises norms for Small Finance Banks transitioning to Universal Banks",
+  "reference": "RBI/DOR/2026-27/321 – Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+  "issued_on": "December 03, 2026",
+  "created_at": "2026-12-04T03:24:56+00:00",
+  "format": "table",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
   "id": "20261203-b6ea03b3be41",
   "regulator": "High Court",
   "category": "Judgment",

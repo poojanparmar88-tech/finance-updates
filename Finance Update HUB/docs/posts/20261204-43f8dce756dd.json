@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI issues final Guidance on Regulatory Principles for Model Risk Management, 2026",
+ "reference": "RBI Press Release 2026-2027/1635",
+ "issued_on": "2026-12-03",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "RBI has issued the final 'Guidance on Regulatory Principles for Model Risk Management, 2026' after considering stakeholder feedback.",
+  "The draft was issued on June 24, 2026, with feedback invited until July 24, 2026.",
+  "The Guidance sets broad regulatory expectations for managing model risk in models used by regulated entities.",
+  "It covers third-party models and models employing Artificial Intelligence.",
+  "A statement on the feedback received on the draft is provided in the Annex to the press release."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "RBI-regulated entities that use quantitative, third-party or AI models, along with their risk, compliance and audit teams.",
+ "action_required": "Read the final Guidance and the feedback statement, compare against current model risk frameworks, and plan any needed changes to governance and validation; the press release gives no effective date, so check the full text.",
+ "social": {
+  "linkedin": "RBI has issued the final 'Guidance on Regulatory Principles for Model Risk Management, 2026' (Press Release 2026-2027/1635, dated December 3, 2026).\n\nThe draft was released on June 24, 2026, with feedback invited until July 24, 2026. RBI says it has examined the feedback and incorporated modifications as deemed appropriate. A statement on the feedback received is provided in the Annex.\n\nThe Guidance lays down broad regulatory expectations for how regulated entities manage model risk. It specifically covers third-party models and models employing Artificial Intelligence.\n\nWhy it matters:\n- Entities relying on vendor or AI-driven models should review their governance of those models.\n- Risk, compliance and internal audit teams should map existing frameworks to the final Guidance.\n- The press release does not state an effective date, so the full text should be checked.\n\nPlease verify the details with the official RBI source before acting.",
+  "x": "RBI issues final 'Guidance on Regulatory Principles for Model Risk Management, 2026'. Covers third-party and AI models used by regulated entities. Draft feedback incorporated, with the Annex giving the feedback statement. Read more on the RBI website.",
+  "instagram": "🏦 RBI has issued its final Model Risk Management Guidance, 2026!\n\n📌 The draft came out on June 24, 2026\n📌 Stakeholder feedback has been examined and incorporated\n📌 It sets broad expectations for managing model risk\n🤖 It covers third-party models and AI models too\n\nIf your organisation is RBI-regulated, now is a good time to review how your models are governed.\n\nCheck the official RBI press release for full details. ✅",
+  "whatsapp": "*RBI: Final Model Risk Management Guidance, 2026*\n\nIssued Dec 3, 2026 (Press Release 2026-2027/1635). Sets broad expectations for model risk management by regulated entities, including third-party and AI models. Feedback on the June 2026 draft has been incorporated. Check the RBI website for the full text.",
+  "hashtags": [
+   "#RBI",
+   "#ModelRiskManagement",
+   "#BankingRegulation",
+   "#AI",
+   "#RiskManagement",
+   "#Compliance",
+   "#NBFC"
+  ]
+ },
+ "id": "20261204-43f8dce756dd",
+ "created_at": "2026-12-04T03:25:54+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+ "source_title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

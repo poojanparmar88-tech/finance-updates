@@ -1,0 +1,77 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Notification",
+ "headline": "RBI revises norms for Small Finance Banks transitioning to Universal Banks",
+ "reference": "RBI/DOR/2026-27/321 – Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+ "issued_on": "December 03, 2026",
+ "effective_from": "Immediate effect",
+ "format": "table",
+ "summary_points": [
+  "RBI substitutes Chapter II of the 2025 Universal Bank licensing guidelines with a new Chapter IIA on voluntary SFB-to-Universal Bank transition.",
+  "Eligible SFBs must apply via PRAVAAH in Form III with a detailed business plan; no new promoters or change in promoters is allowed.",
+  "Transition remains subject to RBI's satisfaction on governance, risk, compliance and business plan viability, and to NOFHC norms where applicable."
+ ],
+ "table": {
+  "columns": [
+   "Parameter",
+   "Requirement"
+  ],
+  "rows": [
+   [
+    "Scheduled status",
+    "Satisfactory track record for minimum five years"
+   ],
+   [
+    "Capital adequacy",
+    "Meet prescribed CRAR requirements"
+   ],
+   [
+    "Profitability",
+    "Net profit in last two financial years"
+   ],
+   [
+    "Asset quality",
+    "GNPA ≤ 3% and NNPA ≤ 1% in last two financial years"
+   ],
+   [
+    "Net worth",
+    "Minimum ₹1,000 crore"
+   ],
+   [
+    "Average total assets",
+    "₹50,000 crore and above over previous four quarters"
+   ],
+   [
+    "Listing",
+    "Shares listed on a recognised stock exchange"
+   ],
+   [
+    "Promoters",
+    "No mandatory promoter; existing promoters continue; no new lock-in"
+   ]
+  ]
+ },
+ "who_is_affected": "Small Finance Banks aspiring to convert into Universal Banks, their promoters and shareholders, and advisers handling licensing applications.",
+ "action_required": "Eligible SFBs should assess themselves against the new criteria and, if proceeding, file Form III through PRAVAAH with a detailed business plan.",
+ "social": {
+  "linkedin": "RBI has issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 (RBI/DOR/2026-27/321, dated December 03, 2026), effective immediately.\n\nChapter II of the 2025 licensing guidelines is replaced by a new Chapter IIA on the voluntary transition of Small Finance Banks to Universal Banks.\n\nKey eligibility conditions:\n- Scheduled status with a satisfactory five-year track record\n- Net profit in the last two financial years\n- GNPA ≤ 3% and NNPA ≤ 1% in the last two financial years\n- Net worth of at least ₹1,000 crore and average total assets of ₹50,000 crore and above\n- Shares listed on a recognised stock exchange\n\nOn shareholding, no identified promoter is mandatory, but existing promoters continue. No new promoters or change in promoters is allowed, and there is no new lock-in requirement.\n\nApplications go through PRAVAAH in Form III with a detailed business plan. Approval depends on RBI's satisfaction on governance, risk management and viability, and NOFHC norms apply as applicable.\n\nPlease verify the details with the official RBI notification before acting.",
+  "x": "RBI issues Amendment Guidelines, 2026 for SFBs moving to Universal Banks: net worth ₹1,000 cr, assets ₹50,000 cr+, listed, GNPA ≤3%, NNPA ≤1%. Effective immediately. Read more on rbi.org.in",
+  "instagram": "🏦 RBI has updated the rules for Small Finance Banks that want to become Universal Banks!\n\n✅ Net worth of at least ₹1,000 crore\n✅ Average assets of ₹50,000 crore+\n✅ Listed shares, 2 years of profit\n✅ GNPA ≤ 3%, NNPA ≤ 1%\n\n🚫 No new promoters or promoter change allowed during transition\n📝 Apply via PRAVAAH in Form III\n\nEffective immediately. Check the official RBI notification for full details.",
+  "whatsapp": "*RBI: SFB to Universal Bank transition norms revised* (RBI/DOR/2026-27/321, 03 Dec 2026)\n\nEligibility: 5-yr scheduled track record, net worth ₹1,000 cr, avg assets ₹50,000 cr+, listed, GNPA ≤3%, NNPA ≤1%. No new promoters. Apply via PRAVAAH (Form III). Effective immediately.",
+  "hashtags": [
+   "#RBI",
+   "#SmallFinanceBanks",
+   "#UniversalBanks",
+   "#BankingRegulation",
+   "#BankLicensing",
+   "#NOFHC"
+  ]
+ },
+ "id": "20261204-62edd24f50f1",
+ "created_at": "2026-12-04T03:24:56+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+ "source_title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

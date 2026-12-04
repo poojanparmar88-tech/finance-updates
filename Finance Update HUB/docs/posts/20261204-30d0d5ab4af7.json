@@ -1,0 +1,87 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Circular",
+ "headline": "RBI exempts Micro and Small Enterprises from FERR on INR forex derivatives",
+ "reference": "RBI/2026-27/320 A.P. (DIR Series) Circular No. 30",
+ "issued_on": "December 03, 2026",
+ "effective_from": "Applies to contracts undertaken after December 03, 2026",
+ "format": "table",
+ "summary_points": [
+  "Authorised Dealers need not maintain FERR on INR forex derivatives with Micro or Small Enterprises as defined under the MSED Act, 2006.",
+  "For all other users, FERR applies to contracts hedging current account purchases of foreign currency against INR, irrespective of notional amount.",
+  "This partly modifies Circular No. 26 dated October 10, 2026 and removes the USD 2 million threshold; rollovers are treated as fresh contracts."
+ ],
+ "table": {
+  "columns": [
+   "Para",
+   "Existing",
+   "Revised"
+  ],
+  "rows": [
+   [
+    "2.3(iii)",
+    "NDDCs offered to resident users for hedging and to non-residents without purpose restriction",
+    "NDDCs offered to users for the purpose of hedging"
+   ],
+   [
+    "2.4(i)(e)",
+    "Unhedged-underlying position limit USD 100 million",
+    "USD 5 million across all ADs"
+   ],
+   [
+    "2.4(ii)",
+    "Free cancel and rebook allowed",
+    "Rebooking of cancelled contracts barred; rollover on maturity allowed"
+   ],
+   [
+    "2.4(iv)",
+    "No undertaking requirement",
+    "Undertaking that exposure is not hedged with another AD; documents kept 2 years"
+   ],
+   [
+    "2.4(vii)(a) / 3B",
+    "No related party restriction",
+    "No INR derivatives with related parties, except cancellation, rollover and back-to-back deals"
+   ],
+   [
+    "3.4(i)(a)-(c)",
+    "Exchange-traded limit USD 100 million",
+    "USD 5 million across Recognized Stock Exchanges"
+   ],
+   [
+    "Part E A(xiv)",
+    "No such requirement",
+    "Daily FERR reporting through CIMS by 5 PM"
+   ],
+   [
+    "Annex I",
+    "No such limit",
+    "NOP-INR in onshore deliverable market within USD 100 million daily"
+   ]
+  ]
+ },
+ "who_is_affected": "Authorised Dealers (banks), their corporate and MSME customers hedging forex exposure, and Recognized Stock Exchanges.",
+ "action_required": "Authorised Dealers should update systems and processes for FERR, the new undertakings, related party curbs and CIMS reporting, and review contracts booked after the circular date.",
+ "social": {
+  "linkedin": "RBI has amended the Foreign Exchange Risk Reserve (FERR) framework for INR foreign exchange derivatives through A.P. (DIR Series) Circular No. 30 dated December 03, 2026.\n\nKey changes:\n- Authorised Dealers need not maintain FERR on INR derivatives with Micro or Small Enterprises (as defined in the MSED Act, 2006).\n- For all other users, FERR applies to contracts hedging current account purchases of foreign currency against INR, regardless of notional amount.\n- This partly modifies Circular No. 26 dated October 10, 2026, after feedback on monitoring the USD 2 million threshold across multiple ADs.\n- Rollovers after the circular date are treated as fresh contracts.\n\nThe Master Direction on Risk Management and Inter-Bank Dealings has also been updated, including a USD 5 million limit for hedging without proving underlying exposure, a bar on rebooking cancelled contracts, restrictions on dealings with related parties and daily FERR reporting through CIMS.\n\nBanks, treasury teams and MSMEs should review their hedging processes.\n\nPlease verify the details with the official RBI circular before acting.",
+  "x": "RBI Circular No. 30 (Dec 3, 2026): No FERR on INR forex derivatives with Micro & Small Enterprises; all other users attract FERR irrespective of notional amount. Master Direction updated. Read more.",
+  "instagram": "🏦 RBI update on forex hedging!\n\nFERR rules for INR forex derivatives have changed:\n✅ No FERR for Micro & Small Enterprises\n📌 Others: FERR applies irrespective of contract size\n🔁 Rollovers count as fresh contracts\n\nThe Master Direction is also updated with new limits, related party curbs and daily CIMS reporting.\n\nIf you handle treasury or forex hedging, check the circular today! 💼\n\nVerify with the official RBI source.",
+  "whatsapp": "*RBI Circular No. 30 (3 Dec 2026): FERR amended*\n\n• No FERR on INR forex derivatives with Micro/Small Enterprises\n• Others: FERR on all hedges of current account purchases of foreign currency, any amount\n• Applies to contracts after 3 Dec 2026; rollovers are fresh contracts\n\nPlease verify with the RBI circular.",
+  "hashtags": [
+   "#RBI",
+   "#FERR",
+   "#ForexDerivatives",
+   "#FEMA",
+   "#AuthorisedDealers",
+   "#MSME",
+   "#Banking"
+  ]
+ },
+ "id": "20261204-30d0d5ab4af7",
+ "created_at": "2026-12-04T03:25:42+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+ "source_title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}
