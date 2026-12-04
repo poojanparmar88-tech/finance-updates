@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Delhi HC: Section 263 valid where AO accepted penny stock LTCG claim without real inquiry",
+ "reference": "Principal Commissioner of Income Tax v. Hulash Chand, ITA 267/2025, Delhi High Court, decided 01.12.2026",
+ "issued_on": "2026-12-01",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: Whether ITAT rightly quashed the PCIT's Section 263 order on a ₹96.44 lakh Section 10(38) LTCG claim from shares rising about 9,650% in two years.",
+  "Held: The AO's order showed no real inquiry into the price surge, the company's business or directors, and gave no reasons for allowing the exemption.",
+  "Held: Banking channels, contract notes and demat records alone are not enough; the test of human probabilities applies. The absence of a SEBI/SAT penalty does not decide the matter.",
+  "Held: The ITAT order was perfunctory and set aside. The matter is remanded to the AO for a detailed inquiry and a reasoned order on the Section 10(38) exemption.",
+  "Impact: Reassessment orders that accept penny stock LTCG claims on documents alone are exposed to revision under Section 263, even where the tax effect is below the filing threshold."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Taxpayers claiming Section 10(38) LTCG exemption on thinly traded or penny stocks, and Assessing Officers and tax advisers handling reassessments and Section 263 proceedings.",
+ "action_required": "Keep evidence of the commercial rationale for the investment and the price movement, and ensure assessment records show specific inquiry and reasons when exemption claims are accepted.",
+ "social": {
+  "linkedin": "Delhi High Court on Section 263 and penny stock LTCG\n\nIn PCIT v. Hulash Chand (ITA 267/2025, decided 1 December 2026), the Delhi High Court upheld the PCIT's revisionary jurisdiction under Section 263.\n\nThe assessee claimed a Section 10(38) exemption on LTCG of ₹96,44,515 from shares of Trinity Tradelink Ltd., bought at ₹10 and sold at about ₹975 within two years. The AO accepted the claim in reassessment without any additions.\n\nThe Court held that:\n- The assessment order did not show the nature or scope of any inquiry.\n- The AO did not examine the 9,650% price surge, the company's business or its directors.\n- Bank records, contract notes and demat statements do not by themselves make a transaction genuine.\n- The absence of a SEBI/SAT penalty cannot, by itself, justify setting aside the PCIT's order.\n\nThe ITAT order was termed perfunctory and set aside. The matter goes back to the AO for a detailed, reasoned decision on the Section 10(38) exemption.\n\nTakeaway: documentation alone may not protect a high-return LTCG claim. Please verify against the official judgment before relying on this update.",
+  "x": "Delhi HC in PCIT v. Hulash Chand: Section 263 upheld where AO accepted a ₹96.44 lakh penny stock LTCG exemption without real inquiry. ITAT order set aside; matter remanded to AO. Read more.",
+  "instagram": "⚖️ Delhi High Court on penny stock LTCG\n\nShares bought at ₹10, sold at about ₹975 in two years. The AO allowed the Section 10(38) exemption on ₹96.44 lakh of gains, but no real inquiry was shown.\n\nThe High Court said:\n📌 Bank records and contract notes alone are not enough\n📌 The AO must probe such a huge price surge\n📌 PCIT was right to invoke Section 263\n\nThe ITAT order was set aside and the case goes back to the AO for a reasoned decision. 🔍\n\nSave this for your next LTCG review!",
+  "whatsapp": "*Delhi HC: PCIT v. Hulash Chand (1 Dec 2026)*\nSection 263 revision upheld. The AO accepted a ₹96.44 lakh Section 10(38) LTCG claim on penny stock shares (₹10 to ~₹975) without real inquiry. ITAT order set aside; matter remanded to the AO for a detailed, reasoned order. Documents alone are not enough.",
+  "hashtags": [
+   "#IncomeTax",
+   "#DelhiHighCourt",
+   "#Section263",
+   "#LTCG",
+   "#PennyStock",
+   "#Section10_38",
+   "#TaxJudgment"
+  ]
+ },
+ "id": "20261204-9d40232e325d",
+ "created_at": "2026-12-04T13:57:18+00:00",
+ "source_url": "https://indiankanoon.org/doc/14258136/",
+ "source_title": "Principal Commissioner Of Income Tax ... vs Hulash Chand on 1 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}

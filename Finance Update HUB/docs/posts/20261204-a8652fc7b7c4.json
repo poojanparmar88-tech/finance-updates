@@ -1,0 +1,78 @@
+{
+ "relevant": true,
+ "regulator": "Income Tax",
+ "category": "Notification",
+ "headline": "CBDT notifies Rule 281B and Form 173B for non-residents claiming Schedule IV exemption",
+ "reference": "Notification No. 156/2026 (G.S.R. 1020(E)), F. No. 370142/36/2026-TPL",
+ "issued_on": "30 November 2026",
+ "effective_from": "Date of publication in the Official Gazette",
+ "format": "table",
+ "summary_points": [
+  "Income-tax (Tenth Amendment) Rules, 2026 insert Rule 281B and Form No. 173B in Appendix III of the Income-tax Rules, 2026.",
+  "Non-residents claiming exemption under Schedule IV [Table: Sl. No. 13B] must furnish Form 173B for every tax year.",
+  "Form is due by the return filing date under section 263(1)(c), filed electronically with digital signature and verified by a CA or authorised signatory."
+ ],
+ "table": {
+  "columns": [
+   "Item",
+   "Requirement"
+  ],
+  "rows": [
+   [
+    "Rule/Form",
+    "Rule 281B; Form No. 173B (after Form 173A, Appendix III)"
+   ],
+   [
+    "Who files",
+    "Non-resident claiming exemption under Schedule IV [Table: Sl. No. 13B]"
+   ],
+   [
+    "Frequency",
+    "Every tax year"
+   ],
+   [
+    "Due date",
+    "Due date for return of income under section 263(1)(c)"
+   ],
+   [
+    "Mode",
+    "Electronic, with digital signature"
+   ],
+   [
+    "Verification",
+    "Chartered Accountant or person authorised by the non-resident"
+   ],
+   [
+    "Part A",
+    "Particulars: name, PAN, TIN, country of residence, first visit year, exemption year"
+   ],
+   [
+    "Part B",
+    "Five preceding years' residential status and days in India, notified scheme, services rendered and amounts, enclosures"
+   ]
+  ]
+ },
+ "who_is_affected": "Non-residents providing services in India under a Central Government notified scheme and claiming the Schedule IV [Table: Sl. No. 13B] exemption, and their tax advisers.",
+ "action_required": "Collect residency, scheme, service and agreement details and file Form 173B electronically by the return due date for each tax year of claim.",
+ "social": {
+  "linkedin": "CBDT has notified Rule 281B and Form No. 173B under the Income-tax Rules, 2026, vide Notification No. 156/2026 dated 30 November 2026.\n\nNon-residents who claim exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025 must now furnish information in Form 173B for every tax year.\n\nKey points:\n- Due by the return filing date under section 263(1)(c)\n- Filed electronically with digital signature\n- Verified by a Chartered Accountant or an authorised signatory\n- Covers residential status for five preceding tax years, details of the notified scheme, services rendered and amounts received\n- Annexures such as the agreement and scheme notification are required\n\nThe rules take effect from the date of publication in the Official Gazette. DGIT (Systems) will lay down the data structure and procedure.\n\nAdvisers of non-resident clients in notified schemes should prepare documentation early.\n\nPlease verify the details with the official notification before acting.",
+  "x": "CBDT notifies Rule 281B & Form 173B (Notification 156/2026): non-residents claiming Schedule IV [Sl. No. 13B] exemption must file annually, digitally signed, by the return due date. Read more.",
+  "instagram": "📢 New from CBDT!\n\nForm No. 173B is now notified for non-residents claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025.\n\n✅ File every tax year\n✅ Due by the return due date under section 263(1)(c)\n✅ Electronic filing with digital signature\n✅ Verified by a CA or authorised signatory\n\nThe form asks for residency details of the past five years, scheme details and services rendered in India 🇮🇳\n\nEffective from the date of Gazette publication. Check the official notification for full details!",
+  "whatsapp": "*CBDT Notification 156/2026* (30 Nov 2026)\n\nRule 281B and *Form 173B* inserted. Non-residents claiming Schedule IV [Sl. No. 13B] exemption must file it yearly, electronically with digital signature, verified by a CA or authorised signatory, by the return due date (section 263(1)(c)).",
+  "hashtags": [
+   "#IncomeTax",
+   "#CBDT",
+   "#IncomeTaxAct2025",
+   "#Form173B",
+   "#NonResident",
+   "#TaxUpdate",
+   "#Notification"
+  ]
+ },
+ "id": "20261204-a8652fc7b7c4",
+ "created_at": "2026-12-04T13:57:01+00:00",
+ "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
+ "source_title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
+ "source_domain": "incometax.gov.in",
+ "source_type": "official"
+}
