@@ -1,0 +1,66 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Notification",
+ "headline": "RBI: SLF for Primary Dealers now at revised repo rate of 6.00%",
+ "reference": "RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27",
+ "issued_on": "December 4, 2026",
+ "effective_from": "December 4, 2026",
+ "format": "table",
+ "summary_points": [
+  "MPC has raised the policy repo rate under LAF by 50 bps, from 5.50% to 6.00%, with immediate effect.",
+  "Standing Liquidity Facility (collateralised liquidity support) for Primary Dealers is available at the revised repo rate.",
+  "The circular is addressed to all Primary Dealers and follows the bi-monthly Monetary Policy Statement, 2026-27."
+ ],
+ "table": {
+  "columns": [
+   "Parameter",
+   "Earlier",
+   "Revised"
+  ],
+  "rows": [
+   [
+    "Policy repo rate (LAF)",
+    "5.50%",
+    "6.00%"
+   ],
+   [
+    "SLF rate for Primary Dealers",
+    "5.50% (at repo rate)",
+    "6.00% (at repo rate)"
+   ],
+   [
+    "Change",
+    "-",
+    "+50 basis points"
+   ],
+   [
+    "Effective",
+    "-",
+    "Immediate (December 4, 2026)"
+   ]
+  ]
+ },
+ "who_is_affected": "All Primary Dealers availing collateralised liquidity support from the RBI, and treasuries tracking short-term funding costs.",
+ "action_required": "Primary Dealers should update their funding cost calculations and systems to reflect the 6.00% SLF rate from December 4, 2026.",
+ "social": {
+  "linkedin": "RBI has increased the policy repo rate by 50 basis points, from 5.50% to 6.00%, with immediate effect, as announced in the bi-monthly Monetary Policy Statement, 2026-27.\n\nIn a circular to all Primary Dealers (RBI/2026-27/323), the RBI has clarified that the Standing Liquidity Facility (collateralised liquidity support) for Primary Dealers will now be available at the revised repo rate of 6.00%.\n\nKey points:\n- Repo rate under LAF: 5.50% to 6.00%\n- SLF for PDs priced at the repo rate\n- Effective immediately, December 4, 2026\n\nWhy it matters: Primary Dealers will see a higher cost of liquidity support, and treasury and finance teams should review short-term borrowing costs, bond market positions and related pricing assumptions.\n\nPlease verify the details with the official RBI circular before acting on them.",
+  "x": "RBI raises repo rate by 50 bps to 6.00% with immediate effect. SLF for Primary Dealers now available at 6.00% (RBI/2026-27/323, Dec 4, 2026). Read more in our update.",
+  "instagram": "📢 RBI update!\n\nThe repo rate is up by 50 bps, from 5.50% to 6.00%, effective immediately. 📈\n\n🏦 The Standing Liquidity Facility for Primary Dealers is now available at 6.00%.\n\n📅 Effective: December 4, 2026\n\nWhat it means: costlier short-term liquidity for Primary Dealers, so treasuries should recheck funding costs.\n\nSave this post for reference! 📌",
+  "whatsapp": "*RBI: SLF for Primary Dealers*\n\nRepo rate raised by 50 bps, from 5.50% to 6.00%, effective immediately (Dec 4, 2026). SLF for Primary Dealers is now at 6.00%.\n\nRef: RBI/2026-27/323",
+  "hashtags": [
+   "#RBI",
+   "#RepoRate",
+   "#MonetaryPolicy",
+   "#PrimaryDealers",
+   "#Banking",
+   "#Finance"
+  ]
+ },
+ "id": "20261204-dcef35a67201",
+ "created_at": "2026-12-04T22:06:05+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+ "source_title": "Standing Liquidity Facility for Primary Dealers",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Calcutta HC: Tax effect under s.115BBE at 60% counts for ₹2 crore appeal limit",
+ "reference": "Principal Commissioner of Income Tax-5 vs Sitaram Pareek, ITAT No. 130 of 2026, Calcutta High Court, judgment dated 03.12.2026",
+ "issued_on": "2026-12-03",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: whether the High Court has pecuniary jurisdiction when the assessee computed tax effect at ₹1.65 crore, below the ₹2 crore limit in Circular No. 09/24.",
+  "Held: tax effect was ₹3.61 crore, computed on ₹4,66,71,960 at the 60% s.115BBE rate plus 25% surcharge and 3% cess, so the limit is crossed.",
+  "Court held tax effect is the difference between tax on assessed income and tax if the disputed additions were removed; interest is excluded.",
+  "Century Plyboards was distinguished, as it was decided on merits and not on pecuniary jurisdiction.",
+  "Impact: the appeal is maintainable and fixed for admission on 10 December 2026; s.69C applicability is a substantial question of law."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Taxpayers and the Revenue litigating s.69C/s.115BBE additions, especially where maintainability under the High Court monetary limit is disputed.",
+ "action_required": "Compute tax effect at the special s.115BBE rate with surcharge and cess when testing the ₹2 crore High Court appeal limit, and support the figures with records.",
+ "social": {
+  "linkedin": "Calcutta High Court on the monetary limit for Revenue appeals\n\nIn PCIT-5 vs Sitaram Pareek (ITAT No. 130 of 2026, judgment dated 3 December 2026), the assessee argued that the tax effect was ₹1.65 crore, below the ₹2 crore limit in CBDT Circular No. 09/24, so the High Court had no jurisdiction.\n\nThe Division Bench disagreed. The addition of ₹4,66,71,960 as unexplained expenditure under s.69C attracts tax under s.115BBE at 60%, plus 25% surcharge and 3% cess. That gives a tax effect of ₹3,60,54,089.\n\nKey takeaways:\n- Tax effect is the difference between tax on assessed income and tax if the disputed issues were removed, excluding interest.\n- At the pre-admission stage, the tax effect is assessed from the assessing officer's order.\n- Century Plyboards was distinguished, as it was decided on merits.\n\nThe appeal was held maintainable and fixed for admission on 10 December 2026.\n\nPlease verify with the official judgment before relying on this update.",
+  "x": "Calcutta HC: tax effect for the ₹2 crore appeal limit must reflect the 60% s.115BBE rate plus surcharge and cess. Tax effect of ₹3.61 cr held enough for the appeal to proceed. PCIT-5 vs Sitaram Pareek. Read more.",
+  "instagram": "⚖️ Calcutta High Court update\n\nCan the Revenue appeal if the tax effect looks like it's under ₹2 crore? 🤔\n\nIn PCIT-5 vs Sitaram Pareek, the assessee said the tax effect was ₹1.65 crore. The Court said no: with s.115BBE tax at 60% plus surcharge and cess, it is ₹3.61 crore. 💰\n\n✅ Appeal is maintainable\n✅ Tax effect is computed at the special rate\n✅ Hearing for admission on 10 Dec 2026\n\nTax pros, check your tax effect math! 📌",
+  "whatsapp": "*Calcutta HC: tax effect and the ₹2 crore limit*\n\nIn PCIT-5 vs Sitaram Pareek (3 Dec 2026), the Court held that tax effect on a s.69C addition must be computed at the s.115BBE rate of 60% plus surcharge and cess. At ₹3,60,54,089, it exceeds the ₹2 crore limit in Circular 09/24, so the appeal is maintainable. Admission hearing: 10 Dec 2026.",
+  "hashtags": [
+   "#IncomeTax",
+   "#CalcuttaHighCourt",
+   "#Section115BBE",
+   "#Section69C",
+   "#TaxLitigation",
+   "#CBDT",
+   "#CharteredAccountants"
+  ]
+ },
+ "id": "20261204-d641f016185c",
+ "created_at": "2026-12-04T22:06:36+00:00",
+ "source_url": "https://indiankanoon.org/doc/40630349/",
+ "source_title": "Principal Commissioner Of Income Tax-5 vs Sitaram Pareek on 3 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}

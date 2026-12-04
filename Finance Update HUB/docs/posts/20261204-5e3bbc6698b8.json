@@ -1,0 +1,69 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI: SGB 2021-22 Series VIII premature redemption price set at ₹12,613 per unit",
+ "reference": "RBI Press Release 2026-2027/1649; GOI notification F. No. 4(5)-B(W&M)/2021 dated October 21, 2021",
+ "issued_on": "2026-12-04",
+ "effective_from": "2026-12-07",
+ "format": "table",
+ "summary_points": [
+  "Premature redemption of SGB 2021-22 Series VIII (issued December 07, 2021) falls due on December 07, 2026.",
+  "Redemption price is the simple average of IBJA closing gold (999 purity) prices of the previous three business days.",
+  "Price is based on closing prices of December 02, 03 and 04, 2026."
+ ],
+ "table": {
+  "columns": [
+   "Particular",
+   "Detail"
+  ],
+  "rows": [
+   [
+    "Tranche",
+    "SGB 2021-22 Series VIII"
+   ],
+   [
+    "Issue date",
+    "December 07, 2021"
+   ],
+   [
+    "Premature redemption due date",
+    "December 07, 2026"
+   ],
+   [
+    "Pricing basis",
+    "Simple average of IBJA 999 purity gold closing price, previous 3 business days"
+   ],
+   [
+    "Price reference dates",
+    "December 02, 03 and 04, 2026"
+   ],
+   [
+    "Redemption price per unit",
+    "₹12,613"
+   ]
+  ]
+ },
+ "who_is_affected": "Holders of Sovereign Gold Bonds 2021-22 Series VIII who wish to redeem prematurely after the fifth year.",
+ "action_required": "Eligible holders should submit premature redemption requests through their bank, post office or agency as per the scheme's process, keeping the ₹12,613 per unit price in mind.",
+ "social": {
+  "linkedin": "RBI has announced the redemption price for premature redemption of Sovereign Gold Bond (SGB) 2021-22 Series VIII.\n\nKey details:\n\n• Issue date: December 07, 2021\n• Premature redemption due date: December 07, 2026 (after the fifth year, on the interest payment date)\n• Redemption price: ₹12,613 per unit\n\nThe price is the simple average of the IBJA closing price of 999 purity gold for the previous three business days, namely December 02, 03 and 04, 2026.\n\nThis is relevant for investors, wealth managers and finance teams reviewing gold bond holdings and liquidity planning, and for advisers helping clients decide between early exit and holding to maturity.\n\nPlease verify the details with the official RBI press release (2026-2027/1649) before acting.",
+  "x": "RBI: Premature redemption price for SGB 2021-22 Series VIII (due Dec 07, 2026) is ₹12,613 per unit, based on the 3-day average IBJA gold price. Check the RBI press release for details.",
+  "instagram": "🪙 SGB alert!\n\nRBI has fixed the premature redemption price for Sovereign Gold Bond 2021-22 Series VIII.\n\n📅 Redemption date: December 07, 2026\n💰 Price: ₹12,613 per unit\n📊 Based on the average IBJA gold closing price of Dec 02, 03 and 04, 2026\n\nHolding this tranche? Check with your bank or agent on how to redeem early. ✅",
+  "whatsapp": "*SGB 2021-22 Series VIII: premature redemption price*\n\nRBI has set the price at *₹12,613 per unit* for redemption due on *December 07, 2026*. It is based on the average IBJA gold price of Dec 02, 03 and 04, 2026.",
+  "hashtags": [
+   "#RBI",
+   "#SovereignGoldBond",
+   "#SGB",
+   "#GoldBond",
+   "#Investment",
+   "#PressRelease"
+  ]
+ },
+ "id": "20261204-5e3bbc6698b8",
+ "created_at": "2026-12-04T22:07:06+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+ "source_title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

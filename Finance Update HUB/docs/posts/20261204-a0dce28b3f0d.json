@@ -1,0 +1,61 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI releases November 2026 Forward Looking Survey results",
+ "reference": "Press Release: 2026-2027/1646",
+ "issued_on": "2026-12-04",
+ "effective_from": "",
+ "format": "table",
+ "summary_points": [
+  "RBI released the results of four forward looking surveys on its website on December 4, 2026.",
+  "Results reflect respondents' views and do not necessarily reflect the views of the Reserve Bank.",
+  "The previous survey round results were released on October 7, 2026."
+ ],
+ "table": {
+  "columns": [
+   "Survey",
+   "Round / Period"
+  ],
+  "rows": [
+   [
+    "Urban Consumer Confidence Survey (UCCS)",
+    "November 2026"
+   ],
+   [
+    "Inflation Expectations Survey of Households (IESH)",
+    "November 2026"
+   ],
+   [
+    "Rural Consumer Confidence Survey (RCCS)",
+    "November 2026"
+   ],
+   [
+    "Survey of Professional Forecasters on Macroeconomic Indicators",
+    "103rd Round"
+   ]
+  ]
+ },
+ "who_is_affected": "Economists, banks, finance teams and analysts who track consumer confidence, inflation expectations and macroeconomic forecasts.",
+ "action_required": "No compliance action is needed; refer to the full survey results on the RBI website for data and planning inputs.",
+ "social": {
+  "linkedin": "The Reserve Bank of India has released the results of its latest Forward Looking Surveys on December 4, 2026.\n\nThe release covers:\n- Urban Consumer Confidence Survey (UCCS) – November 2026\n- Inflation Expectations Survey of Households (IESH) – November 2026\n- Rural Consumer Confidence Survey (RCCS) – November 2026\n- Survey of Professional Forecasters on Macroeconomic Indicators – 103rd Round\n\nRBI notes that the results are based on feedback from respondents and do not necessarily reflect the views of the Reserve Bank. The previous round was released on October 7, 2026.\n\nThere is no compliance action here, but finance teams, treasury professionals and advisors may find the data useful for demand outlook, pricing and budgeting discussions.\n\nPlease verify the details and figures with the official RBI press release (2026-2027/1646) before relying on them.",
+  "x": "RBI has released November 2026 results of UCCS, IESH, RCCS and the 103rd round of the Survey of Professional Forecasters (Press Release 2026-2027/1646). Read more on the RBI website.",
+  "instagram": "📊 RBI has released its latest Forward Looking Surveys!\n\nWhat's included:\n🏙️ Urban Consumer Confidence – Nov 2026\n🏠 Inflation Expectations of Households – Nov 2026\n🌾 Rural Consumer Confidence – Nov 2026\n📈 Survey of Professional Forecasters – 103rd Round\n\nThese reflect respondents' views, not RBI's own.\n\nUseful for anyone tracking the economy! Check the RBI website for the full results.",
+  "whatsapp": "*RBI Forward Looking Surveys released (4 Dec 2026)*\nCovers UCCS, IESH, RCCS (all November 2026) and the 103rd round of the Survey of Professional Forecasters. Results reflect respondents' views, not RBI's. Full details on the RBI website (PR 2026-2027/1646).",
+  "hashtags": [
+   "#RBI",
+   "#ForwardLookingSurvey",
+   "#InflationExpectations",
+   "#ConsumerConfidence",
+   "#Economy",
+   "#PressRelease"
+  ]
+ },
+ "id": "20261204-a0dce28b3f0d",
+ "created_at": "2026-12-04T22:07:32+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+ "source_title": "RBI releases the results of Forward Looking Surveys",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

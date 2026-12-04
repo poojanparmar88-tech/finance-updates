@@ -1,0 +1,42 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI: FRB 2031 interest rate set at 7.55% for Dec 2026–Jun 2027 half-year",
+ "reference": "Press Release: 2026-2027/1650",
+ "issued_on": "2026-12-04",
+ "effective_from": "2026-12-07",
+ "format": "summary",
+ "summary_points": [
+  "Interest rate on GoI Floating Rate Bond 2031 (FRB 2031) fixed at 7.55% per annum.",
+  "Applicable for the half year from December 07, 2026 to June 06, 2027.",
+  "Coupon = average Weighted Average Yield of last three 182-day T-Bill auctions plus a fixed spread of 1%.",
+  "Rate fixing day for the reset is December 07, 2026."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Holders and investors in GoI Floating Rate Bond 2031, including banks, treasuries, corporates and individual bondholders.",
+ "action_required": "Update interest accrual and income projections for FRB 2031 holdings for the half year starting December 07, 2026.",
+ "social": {
+  "linkedin": "RBI has announced the coupon reset for the Government of India Floating Rate Bond 2031 (FRB 2031).\n\nThe rate of interest applicable for the half year December 07, 2026 to June 06, 2027 will be 7.55% per annum.\n\nHow the rate works:\n- Base rate is the average Weighted Average Yield of the last three auctions of 182-day T-Bills\n- Plus a fixed spread of 1%\n\nWhy it matters:\nTreasury teams, banks, and corporate investors holding FRB 2031 should update their interest accrual schedules and cash-flow projections for the new half-year. Finance teams and CAs advising on investment income should reflect the revised rate in their workings.\n\nThe release is numbered 2026-2027/1650 and was issued on December 04, 2026.\n\nPlease verify the details with the official RBI press release before acting.",
+  "x": "RBI: Interest rate on GoI Floating Rate Bond 2031 set at 7.55% p.a. for Dec 7, 2026 to Jun 6, 2027. Coupon = avg 182-day T-Bill yield + 1% spread. Read more on the RBI website.",
+  "instagram": "📢 RBI update for bond investors!\n\nThe rate on Government of India Floating Rate Bond 2031 is now 7.55% per annum 💰\n\n🗓️ Applicable: Dec 7, 2026 to Jun 6, 2027\n\n📊 How it's set: average yield of the last 3 auctions of 182-day T-Bills + a fixed 1% spread\n\nIf you hold FRB 2031, update your interest calculations for the new half-year ✅\n\nAlways check the official RBI release for details.",
+  "whatsapp": "*RBI: FRB 2031 rate reset*\n\nInterest on GoI Floating Rate Bond 2031 is *7.55% p.a.* for Dec 7, 2026 – Jun 6, 2027.\n\nCoupon = average 182-day T-Bill yield (last 3 auctions) + 1% spread.\n\nHolders should update accruals. Ref: Press Release 2026-2027/1650.",
+  "hashtags": [
+   "#RBI",
+   "#FloatingRateBond",
+   "#FRB2031",
+   "#GovernmentSecurities",
+   "#BondMarket",
+   "#Treasury"
+  ]
+ },
+ "id": "20261204-7d19840cf187",
+ "created_at": "2026-12-04T22:06:55+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+ "source_title": "Rate of interest on Government of India Floating Rate Bond 2031",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

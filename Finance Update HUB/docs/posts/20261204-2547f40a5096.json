@@ -1,0 +1,61 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Notification",
+ "headline": "RBI raises policy repo rate by 50 bps to 6.00%; SDF 5.75%, MSF 6.25%",
+ "reference": "RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27",
+ "issued_on": "December 04, 2026",
+ "effective_from": "December 04, 2026 (immediate effect)",
+ "format": "table",
+ "summary_points": [
+  "MPC has increased the policy repo rate under the LAF by 50 basis points, from 5.50% to 6.00%, with immediate effect.",
+  "SDF rate and MSF rate stand adjusted to 5.75% and 6.25% respectively, with immediate effect.",
+  "All other terms and conditions of the extant LAF Scheme remain unchanged."
+ ],
+ "table": {
+  "columns": [
+   "Rate",
+   "Earlier",
+   "Revised"
+  ],
+  "rows": [
+   [
+    "Policy repo rate",
+    "5.50%",
+    "6.00%"
+   ],
+   [
+    "SDF rate",
+    "5.00%",
+    "5.75%"
+   ],
+   [
+    "MSF rate",
+    "5.75%",
+    "6.25%"
+   ]
+  ]
+ },
+ "who_is_affected": "All LAF participants, including banks and primary dealers, and indirectly borrowers and depositors whose rates are linked to the repo rate.",
+ "action_required": "LAF participants should apply the revised rates to operations from December 04, 2026 and treasury and lending teams should review repo-linked pricing.",
+ "social": {
+  "linkedin": "RBI has changed the Liquidity Adjustment Facility rates with immediate effect, following the Monetary Policy Statement dated December 04, 2026.\n\nKey changes:\n- Policy repo rate raised by 50 basis points, from 5.50% to 6.00%\n- SDF rate adjusted to 5.75%\n- MSF rate adjusted to 6.25%\n- All other terms of the extant LAF Scheme remain unchanged\n\nWhy it matters: repo-linked loan rates, treasury operations and short-term funding costs for banks and other LAF participants are likely to be affected. Finance teams and advisers may want to revisit floating-rate borrowing costs and cash management plans.\n\nReference: RBI/2026-27/322 (FMOD.MAOG.No.155/01.01.001/2026-27).\n\nPlease verify the details with the official RBI source before acting.",
+  "x": "RBI hikes policy repo rate by 50 bps to 6.00% with immediate effect. SDF now 5.75%, MSF 6.25%. Other LAF terms unchanged. Read more on the RBI site.",
+  "instagram": "📢 RBI rate update!\n\nThe policy repo rate goes up by 50 bps, from 5.50% to 6.00%, effective immediately.\n\n💰 SDF rate: 5.75%\n🏦 MSF rate: 6.25%\n\nAll other LAF terms stay the same. Repo-linked loans and funding costs may be affected, so keep an eye on your EMIs and treasury plans.\n\nCheck the official RBI notification for details. ✅",
+  "whatsapp": "*RBI changes LAF rates (Dec 04, 2026)*\nRepo rate up 50 bps: 5.50% to *6.00%*\nSDF: *5.75%*\nMSF: *6.25%*\nEffective immediately. Other LAF terms unchanged.\nRef: RBI/2026-27/322",
+  "hashtags": [
+   "#RBI",
+   "#RepoRate",
+   "#MonetaryPolicy",
+   "#LAF",
+   "#Banking",
+   "#Finance"
+  ]
+ },
+ "id": "20261204-2547f40a5096",
+ "created_at": "2026-12-04T22:06:46+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+ "source_title": "Liquidity Adjustment Facility- Change in rates",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}

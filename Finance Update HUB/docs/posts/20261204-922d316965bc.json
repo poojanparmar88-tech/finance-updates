@@ -1,0 +1,70 @@
+{
+ "relevant": true,
+ "regulator": "RBI",
+ "category": "Press Release",
+ "headline": "RBI to hold ₹75,000 crore overnight VRR auction under LAF on December 07, 2026",
+ "reference": "Press Release: 2026-2027/1651",
+ "issued_on": "2026-12-04",
+ "effective_from": "2026-12-07",
+ "format": "table",
+ "summary_points": [
+  "RBI will conduct an overnight Variable Rate Repo (VRR) auction under the LAF after reviewing current and evolving near-term liquidity conditions.",
+  "The auction is scheduled for Monday, December 07, 2026, with a notified amount of ₹75,000 crore.",
+  "Operational guidelines are the same as in Press Release 2021-2022/1572 dated January 20, 2022."
+ ],
+ "table": {
+  "columns": [
+   "Parameter",
+   "Details"
+  ],
+  "rows": [
+   [
+    "Auction date",
+    "Monday, December 07, 2026"
+   ],
+   [
+    "Notified amount",
+    "₹75,000 crore"
+   ],
+   [
+    "Tenor",
+    "1 day (overnight)"
+   ],
+   [
+    "Window timing",
+    "09:30 AM to 10:00 AM"
+   ],
+   [
+    "Date of reversal",
+    "Tuesday, December 08, 2026"
+   ],
+   [
+    "Guidelines",
+    "As per Press Release 2021-2022/1572 dated Jan 20, 2022"
+   ]
+  ]
+ },
+ "who_is_affected": "Banks and other LAF-eligible participants, and treasury teams tracking short-term liquidity and money market rates.",
+ "action_required": "Eligible participants wishing to bid should do so within the 09:30-10:00 AM window on December 07, 2026, as per the 2022 operational guidelines.",
+ "social": {
+  "linkedin": "RBI has announced an Overnight Variable Rate Repo (VRR) auction under the Liquidity Adjustment Facility (LAF).\n\nKey details:\n- Auction date: Monday, December 07, 2026\n- Notified amount: ₹75,000 crore\n- Tenor: 1 day\n- Window: 09:30 AM to 10:00 AM\n- Reversal: Tuesday, December 08, 2026\n\nThe decision follows a review of current and evolving near-term liquidity conditions. Operational guidelines remain the same as those in RBI Press Release 2021-2022/1572 dated January 20, 2022.\n\nFor treasury and finance teams, this is a signal worth watching for short-term money market conditions and funding costs.\n\nPlease verify the details with the official RBI press release (2026-2027/1651) before acting.",
+  "x": "RBI to conduct a ₹75,000 crore overnight Variable Rate Repo (VRR) auction under LAF on Dec 07, 2026 (09:30-10:00 AM; reversal Dec 08). Details in the RBI press release 2026-2027/1651. Read more.",
+  "instagram": "💰 RBI liquidity update!\n\nRBI will hold an overnight Variable Rate Repo (VRR) auction under LAF.\n\n📅 Date: Monday, Dec 07, 2026\n💵 Amount: ₹75,000 crore\n⏱ Window: 9:30-10:00 AM\n🔁 Reversal: Tuesday, Dec 08, 2026\n\nThis follows a review of near-term liquidity conditions. Guidelines are the same as the January 2022 press release.\n\nFollow for more regulatory updates! 📲",
+  "whatsapp": "*RBI Overnight VRR Auction*\nRBI will conduct a ₹75,000 crore 1-day Variable Rate Repo auction under LAF on *Monday, Dec 07, 2026* (09:30-10:00 AM). Reversal on Dec 08, 2026. Guidelines as per Press Release 2021-2022/1572. Ref: 2026-2027/1651.",
+  "hashtags": [
+   "#RBI",
+   "#LAF",
+   "#VRR",
+   "#Liquidity",
+   "#MonetaryPolicy",
+   "#Banking",
+   "#RepoAuction"
+  ]
+ },
+ "id": "20261204-922d316965bc",
+ "created_at": "2026-12-04T22:06:14+00:00",
+ "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+ "source_title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+ "source_domain": "rbi.org.in",
+ "source_type": "official"
+}
