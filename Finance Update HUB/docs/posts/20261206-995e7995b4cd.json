@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Karnataka HC: Time-barred GST appeal doesn't bar Sec 73/74 recovery of erroneous refund",
+ "reference": "Commissioner of Central Tax v. M/s Jeans Knit Pvt Ltd, WA No. 989 of 2026 (T-RES), Karnataka High Court (Division Bench)",
+ "issued_on": "2026-12-04",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: Could an Order-in-Original under Sec 73/74 CGST be quashed merely because Revenue's Sec 107 appeal against refund orders was time-barred?",
+  "Held: No. The OIO must be examined independently; the Single Judge's order allowing W.P.16372/2022 solely on limitation was set aside.",
+  "Doctrine of merger does not apply where an appeal is rejected on limitation, so refund sanction orders did not attain finality.",
+  "Recourse to Sec 73/74 is not foreclosed where refund was processed on an erroneous statement and no officer considered the error; 'input' excludes capital goods.",
+  "Impact: Revenue can pursue recovery of erroneous refunds even after failed appeals on limitation; exporters' refund claims on capital goods ITC remain exposed."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Exporters and 100% EOUs that received GST refunds of unutilised ITC, particularly involving capital goods, and the tax officers handling recovery.",
+ "action_required": "Review past refund claims and sanction orders for ITC on capital goods and prepare for possible Sec 73/74 proceedings, verifying the full judgment before relying on it.",
+ "social": {
+  "linkedin": "Karnataka High Court (Division Bench) has ruled in Commissioner of Central Tax v. M/s Jeans Knit Pvt Ltd (WA No. 989 of 2026) on recovery of erroneous GST refunds.\n\nThe Revenue's Sec 107 appeals against refund sanction orders had been held time-barred. The Single Judge then quashed the subsequent Order-in-Original on that basis alone.\n\nThe Division Bench reversed this. Key takeaways:\n\n- The OIO must be examined independently of the time-barred appellate order.\n- Doctrine of merger does not apply when an appeal is dismissed on limitation, as there is no adjudication on merits.\n- Recourse to Sections 73/74 of the CGST Act is not foreclosed where no final adjudication occurred on entitlement to refund.\n- 'Input' under Sec 2(59) excludes capital goods, so a refund claim stating ITC on inputs may be prima facie erroneous.\n\nFor exporters and EOUs, refunds sanctioned earlier may still be revisited through show cause notices, even if Revenue's appeals failed on delay.\n\nPlease verify the details with the official judgment before acting.",
+  "x": "Karnataka HC: A time-barred Sec 107 appeal doesn't bar Revenue from Sec 73/74 recovery of erroneous GST refunds; doctrine of merger inapplicable. Jeans Knit Pvt Ltd, WA 989/2026. Read more.",
+  "instagram": "⚖️ Karnataka High Court on GST refunds\n\nRevenue's appeal against refund orders was time-barred. Does that end the matter? Not quite! 🤔\n\nThe Court held:\n✅ A limitation-based dismissal doesn't mean the refund order \"merged\" with the appellate order\n✅ Sec 73/74 recovery is still open if a refund was based on an erroneous statement\n✅ 'Input' doesn't include capital goods\n\nExporters, time to revisit your refund files! 📂\n\nCase: Commissioner of Central Tax v. Jeans Knit Pvt Ltd",
+  "whatsapp": "*Karnataka HC: Erroneous GST refund recovery*\n\nIn Commissioner of Central Tax v. Jeans Knit Pvt Ltd (WA 989/2026), the Division Bench held that a time-barred Sec 107 appeal does not stop Sec 73/74 proceedings. Doctrine of merger doesn't apply on limitation dismissals. Exporters should review refunds involving capital goods ITC.",
+  "hashtags": [
+   "#GST",
+   "#KarnatakaHighCourt",
+   "#GSTRefund",
+   "#CGST",
+   "#Section74",
+   "#Exporters",
+   "#IndirectTax"
+  ]
+ },
+ "id": "20261206-995e7995b4cd",
+ "created_at": "2026-12-06T10:40:30+00:00",
+ "source_url": "https://indiankanoon.org/doc/175644403/",
+ "source_title": "The Commissioner Of Central Tax vs M/S Jeans Knit Private Limited on 4 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}
