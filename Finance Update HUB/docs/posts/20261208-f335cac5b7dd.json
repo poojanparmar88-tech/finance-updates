@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Calcutta HC: Successor AO cannot pass fresh order after predecessor gave appeal effect",
+ "reference": "Sandersons and Morgans & Anr. vs Income Tax Officer, Ward-22(2), Kolkata & Ors., WPO/249/2026, Calcutta High Court (Justice Smita Das De)",
+ "issued_on": "4 December 2026",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: Could a successor AO pass a fresh order giving effect to the same CIT(A) order that his predecessor had already given effect to on 5 September 2023 for AY 2018-19?",
+  "Held: The first AO became functus officio; the successor's order of 1 March 2024 was without jurisdiction and was quashed, following Bombay HC in Classic Share and Stock Broking Services.",
+  "Held: A signed and communicated order cannot be disowned for lack of internal approval or CPC accounting; these are administrative matters.",
+  "Direction: Refund with Section 244A interest per the 5 September 2023 order to be paid within six weeks of communication of the order.",
+  "Impact: Department must challenge an erroneous appeal effect order before the proper forum, not through a second order by a successor officer."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Assessees awaiting refunds after appeal effect orders, and Income Tax officers and CPC handling appeal effect and refund adjustments.",
+ "action_required": "Assessees facing a second appeal effect order by a successor AO may consider a writ challenge under Article 226, and the Department should route any disagreement through the proper appellate forum.",
+ "social": {
+  "linkedin": "Calcutta High Court on appeal effect orders: a successor Assessing Officer cannot pass a fresh order once his predecessor has already given effect to the appellate order.\n\nIn Sandersons and Morgans vs ITO (WPO/249/2026, decided 4 December 2026), the AO gave effect to the CIT(A) order for AY 2018-19 on 5 September 2023, granting refund with interest. The successor AO then passed another order on 1 March 2024, cutting TDS credit and raising a small demand.\n\nThe Court, following the Bombay High Court in Classic Share and Stock Broking Services, held that the first AO became functus officio and the second order was without jurisdiction. It quashed that order.\n\nThe Court also held that a signed and communicated order cannot be disowned because internal approval was refused or CPC did not account for it.\n\nThe Department must grant the refund with Section 244A interest within six weeks.\n\nA useful precedent for pending refund and appeal effect disputes.\n\nPlease verify with the official judgment before relying on it.",
+  "x": "Calcutta HC: once an AO gives effect to an appellate order, a successor AO has no jurisdiction to pass a fresh one. Second order quashed; refund with s.244A interest within 6 weeks. Sandersons and Morgans vs ITO. Read more.",
+  "instagram": "⚖️ Calcutta High Court update!\n\nOnce an Assessing Officer has given effect to an appellate order, he is functus officio. 🙌\n\nIn Sandersons and Morgans vs ITO, the successor AO passed a second order for AY 2018-19. The Court quashed it. 🚫\n\n💰 Refund with Section 244A interest must be paid within 6 weeks.\n\n📌 Internal approval or CPC accounting issues cannot undo a signed and communicated order.\n\nPending refund dispute? This one is worth a read! 📖",
+  "whatsapp": "*Calcutta HC: Successor AO can't re-do appeal effect*\n\nIn Sandersons and Morgans vs ITO (4 Dec 2026), the Court quashed the 1 March 2024 order passed by a successor AO after the predecessor had already given appeal effect on 5 Sept 2023. Refund with s.244A interest to be paid within 6 weeks. Signed orders can't be disowned for lack of CPC accounting.",
+  "hashtags": [
+   "#IncomeTax",
+   "#CalcuttaHighCourt",
+   "#TaxRefund",
+   "#Section244A",
+   "#AppealEffect",
+   "#WritPetition",
+   "#TaxLitigation"
+  ]
+ },
+ "id": "20261208-f335cac5b7dd",
+ "created_at": "2026-12-08T13:32:10+00:00",
+ "source_url": "https://indiankanoon.org/doc/26988484/",
+ "source_title": "Sandersons And Morgans And Anr vs Income Tax Officer on 4 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}

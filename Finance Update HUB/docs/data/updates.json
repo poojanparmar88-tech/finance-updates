@@ -1,5 +1,77 @@
 [
  {
+  "id": "20261208-9dcbba99b6d3",
+  "regulator": "RBI",
+  "category": "Press Release",
+  "headline": "RBI extends Directions on Mogaveera Co-operative Bank till March 12, 2027",
+  "reference": "RBI Press Release 2026-2027/1671; Directive No. CO.DOS.SED.No.S1887/12-22-144/2026-2027 dated June 11, 2026",
+  "issued_on": "2026-12-08",
+  "created_at": "2026-12-08T13:32:37+00:00",
+  "format": "summary",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261208-31db1232c903",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Telangana HC: Writ against GST registration cancellation dismissed; use Section 30/107 remedies",
+  "reference": "M/s Tanushri Enterprises vs The Superintendent of Central Tax, Writ Petition No. 39090 of 2026, Telangana High Court, decided 05.12.2026",
+  "issued_on": "05-12-2026",
+  "created_at": "2026-12-08T13:32:24+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261208-f335cac5b7dd",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Calcutta HC: Successor AO cannot pass fresh order after predecessor gave appeal effect",
+  "reference": "Sandersons and Morgans & Anr. vs Income Tax Officer, Ward-22(2), Kolkata & Ors., WPO/249/2026, Calcutta High Court (Justice Smita Das De)",
+  "issued_on": "4 December 2026",
+  "created_at": "2026-12-08T13:32:10+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261208-6290cc2d2934",
+  "regulator": "MCA",
+  "category": "Press Release",
+  "headline": "MCA Secretary on iPIE platform for insolvency information sharing and monitoring",
+  "reference": "",
+  "issued_on": "2026-12-08",
+  "created_at": "2026-12-08T13:31:55+00:00",
+  "format": "summary",
+  "source_domain": "news.google.com",
+  "source_type": "news"
+ },
+ {
+  "id": "20261208-5b3fc833c2e3",
+  "regulator": "RBI",
+  "category": "Press Release",
+  "headline": "RBI issues draft directions on harmonised disclosure of interest rates on loans by REs",
+  "reference": "Press Release: 2026-2027/1672",
+  "issued_on": "2026-12-08",
+  "created_at": "2026-12-08T13:31:47+00:00",
+  "format": "summary",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261208-4adf57cf8c39",
+  "regulator": "RBI",
+  "category": "Notification",
+  "headline": "RBI amends FEMA Debt Instruments Regulations for NRI/OCI investments on repatriation basis",
+  "reference": "Notification No. FEMA.396(5)/2026-RB",
+  "issued_on": "04 December 2026",
+  "created_at": "2026-12-08T13:31:36+00:00",
+  "format": "table",
+  "source_domain": "rbi.org.in",
+  "source_type": "official"
+ },
+ {
   "id": "20261208-6e8b2228550f",
   "regulator": "Income Tax",
   "category": "Notification",
