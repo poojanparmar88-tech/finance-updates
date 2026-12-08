@@ -1,5 +1,41 @@
 [
  {
+  "id": "20261208-6e8b2228550f",
+  "regulator": "Income Tax",
+  "category": "Notification",
+  "headline": "CBDT substitutes Rule 75 and Forms 41, 41A for non-resident treaty relief claims",
+  "reference": "Notification No. 161/2026 (G.S.R. 1032(E)), Income-tax (Eleventh Amendment) Rules, 2026",
+  "issued_on": "2026-12-04",
+  "created_at": "2026-12-08T02:26:09+00:00",
+  "format": "table",
+  "source_domain": "incometax.gov.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261208-e02269f2ee21",
+  "regulator": "Income Tax",
+  "category": "Notification",
+  "headline": "CBDT extends Rule 75 residence verification to pending s.90 DTAA claims up to AY 2026-27",
+  "reference": "Notification No. 162/2026 (S.O. 6584(E)), F. No. 370142/40/2026-TPL – Income-tax (Removal of Difficulties) Second Order, 2026",
+  "issued_on": "2026-12-04",
+  "created_at": "2026-12-08T02:25:54+00:00",
+  "format": "table",
+  "source_domain": "incometax.gov.in",
+  "source_type": "official"
+ },
+ {
+  "id": "20261208-531350e8e07b",
+  "regulator": "Income Tax",
+  "category": "Notification",
+  "headline": "CBDT designates JS (Budget), DEA to receive information on NSSF account holder review",
+  "reference": "Notification No. 163/2026 (S.O. 6586(E)), F. No. 225/130/2026/ITA-II",
+  "issued_on": "2026-12-04",
+  "created_at": "2026-12-08T02:25:38+00:00",
+  "format": "summary",
+  "source_domain": "incometax.gov.in",
+  "source_type": "official"
+ },
+ {
   "id": "20261207-62d3e67d5943",
   "regulator": "RBI",
   "category": "Press Release",

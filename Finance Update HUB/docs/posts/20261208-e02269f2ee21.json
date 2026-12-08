@@ -1,0 +1,66 @@
+{
+ "relevant": true,
+ "regulator": "Income Tax",
+ "category": "Notification",
+ "headline": "CBDT extends Rule 75 residence verification to pending s.90 DTAA claims up to AY 2026-27",
+ "reference": "Notification No. 162/2026 (S.O. 6584(E)), F. No. 370142/40/2026-TPL – Income-tax (Removal of Difficulties) Second Order, 2026",
+ "issued_on": "2026-12-04",
+ "effective_from": "Date of publication in the Official Gazette",
+ "format": "table",
+ "summary_points": [
+  "CBDT issues the Income-tax (Removal of Difficulties) Second Order, 2026 under section 535(1) and (2) of the Income-tax Act, 2025.",
+  "Rule 75 of the Income-tax Rules, 2026 will apply, mutatis mutandis, to verify non-resident residence for section 90 claims in AY 2026-27 and earlier assessments under the 1961 Act.",
+  "Where Rule 75 documents are not on record, the AO must allow a reasonable period to furnish them, subject to the time available to complete the assessment."
+ ],
+ "table": {
+  "columns": [
+   "Reference in Rule 75",
+   "To be read as"
+  ],
+  "rows": [
+   [
+    "Section 159",
+    "Section 90 of the 1961 Act"
+   ],
+   [
+    "Section 159(8)",
+    "Section 90(5) of the 1961 Act"
+   ],
+   [
+    "Section 2(85)",
+    "Section 2(35) of the 1961 Act"
+   ],
+   [
+    "Form No. 41A",
+    "Form No. 10F of the Income-tax Rules, 1962"
+   ],
+   [
+    "Form No. 41",
+    "Information to be furnished to the Assessing Officer"
+   ]
+  ]
+ },
+ "who_is_affected": "Non-resident assessees claiming treaty relief under section 90 on a certificate of residence in pending assessments for AY 2026-27 or earlier, and the Assessing Officers handling them.",
+ "action_required": "Check that the residence certificate, Form 10F and the other information required under Rule 75 are on record in pending assessments, and be ready to furnish them when the AO allows time.",
+ "social": {
+  "linkedin": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026 (Notification No. 162/2026, dated 4 December 2026).\n\nThe difficulty: Rule 75 of the Income-tax Rules, 2026 prescribes how residence is verified for treaty relief, but it did not apply to assessments continuing under the repealed 1961 Act.\n\nWhat the Order does:\n- Rule 75 will apply, mutatis mutandis, to pending assessments for AY 2026-27 and earlier where a section 90 benefit is claimed on a certificate of residence.\n- If the required documents are not on record, the AO must allow a reasonable period to furnish them, subject to the time available to complete the assessment.\n- References are read across: section 159 as section 90, Form 41A as Form 10F, and Form 41 as the information furnished to the AO.\n\nThe Order is effective from the date of its publication in the Official Gazette.\n\nNon-resident assessees and their advisers should review pending assessments and keep the residence documentation ready.\n\nPlease verify the details against the official notification before acting.",
+  "x": "CBDT Notification 162/2026: Rule 75 residence verification now extends to pending s.90 treaty claims for AY 2026-27 and earlier. AO to allow reasonable time to furnish documents. Read more on the official source.",
+  "instagram": "📢 CBDT update for NRIs and cross-border businesses!\n\nNotification 162/2026 extends Rule 75 (verification of residence) to pending treaty-relief claims under section 90 for AY 2026-27 and earlier.\n\n✅ Form 41A is read as Form 10F\n✅ AO must give reasonable time to furnish missing documents\n✅ Effective from the date of Gazette publication\n\nHave a pending assessment with a Tax Residency Certificate? Check your documents now 📄\n\nSee the official notification for full details.",
+  "whatsapp": "*CBDT Notification 162/2026 (4 Dec 2026)*\nRule 75 of the Income-tax Rules, 2026 now applies to verify non-resident status for section 90 DTAA claims in pending assessments for AY 2026-27 and earlier. Form 41A is read as Form 10F. AO to allow reasonable time to furnish missing documents. Effective from Gazette publication.",
+  "hashtags": [
+   "#IncomeTax",
+   "#CBDT",
+   "#DTAA",
+   "#Section90",
+   "#NonResident",
+   "#TaxUpdate",
+   "#Rule75"
+  ]
+ },
+ "id": "20261208-e02269f2ee21",
+ "created_at": "2026-12-08T02:25:54+00:00",
+ "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf",
+ "source_title": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlie",
+ "source_domain": "incometax.gov.in",
+ "source_type": "official"
+}

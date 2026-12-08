@@ -1,0 +1,71 @@
+{
+ "relevant": true,
+ "regulator": "Income Tax",
+ "category": "Notification",
+ "headline": "CBDT substitutes Rule 75 and Forms 41, 41A for non-resident treaty relief claims",
+ "reference": "Notification No. 161/2026 (G.S.R. 1032(E)), Income-tax (Eleventh Amendment) Rules, 2026",
+ "issued_on": "2026-12-04",
+ "effective_from": "Date of publication in the Official Gazette",
+ "format": "table",
+ "summary_points": [
+  "Rule 75 of the Income-tax Rules, 2026 is substituted; it covers documents for treaty relief under section 159(1) and (2) and verification of residence.",
+  "Non-residents must furnish a residence certificate plus section 159(8)(b) information in Form 41 or 41A, depending on when the investment was made.",
+  "AO may examine claims further for tax avoidance or ineligibility, with reasons recorded and approval of the Commissioner or Principal Commissioner."
+ ],
+ "table": {
+  "columns": [
+   "Situation",
+   "Form",
+   "Key requirement"
+  ],
+  "rows": [
+   [
+    "Income from transfer of investment made before 1 April 2017",
+    "Form 41A",
+    "Residence certificate and declaration; annexures A-1 to A-8 incl. proof of investment date"
+   ],
+   [
+    "Income from transfer of investment made on or after 1 April 2017",
+    "Form 41",
+    "Residence certificate plus annexures A-2 to A-13 (holding structure, activities, rationale)"
+   ],
+   [
+    "Other income (non-investment transfer)",
+    "Form 41",
+    "Residence certificate and section 159(8)(b) information"
+   ],
+   [
+    "Resident in India seeking residence certificate",
+    "Form 42 / Form 43",
+    "Apply in Form 42; AO issues certificate in Form 43"
+   ],
+   [
+    "AO further examination (Form 41 cases)",
+    "Rule 75(6)",
+    "Written reasons and Commissioner or Principal Commissioner approval"
+   ]
+  ]
+ },
+ "who_is_affected": "Non-resident assessees claiming treaty benefits in India, including investors and entities, along with their tax advisors and Assessing Officers.",
+ "action_required": "Update documentation checklists to prepare Form 41 or 41A with the required annexures and certified statements before claiming treaty relief.",
+ "social": {
+  "linkedin": "CBDT has notified the Income-tax (Eleventh Amendment) Rules, 2026 vide Notification No. 161/2026 dated 4 December 2026, substituting Rule 75 of the Income-tax Rules, 2026.\n\nThe revised rule governs documents and information that non-residents must furnish to claim double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025.\n\nKey points:\n- Investments made before 1 April 2017: Form 41A\n- Investments made on or after 1 April 2017, and other income: Form 41\n- Annexures include certified statements on directors' residence, board meetings, bank account, financial statements, tax returns, holding structure and commercial rationale\n- AO can examine claims further for avoidance arrangements or eligibility, with recorded reasons and senior approval\n- Residents apply in Form 42 for a residence certificate in Form 43\n\nThe rules take effect from the date of publication in the Official Gazette.\n\nNon-resident clients and fund structures should review their documentation readiness now.\n\nPlease verify with the official Gazette notification before acting.",
+  "x": "CBDT Notification 161/2026: Rule 75 substituted; new Forms 41 and 41A for non-residents claiming treaty relief under section 159 of the Income-tax Act, 2025. Effective from Gazette publication. Read more.",
+  "instagram": "📢 New CBDT update for non-residents!\n\nRule 75 has been replaced, with revised Forms 41 and 41A to claim treaty (DTAA) relief under section 159 of the Income-tax Act, 2025.\n\n📝 Investment made before 1 Apr 2017? Form 41A\n📝 On or after 1 Apr 2017 or other income? Form 41\n\nExpect annexures on residence, board meetings, bank accounts, holding structure and commercial rationale 🌍\n\nEffective from the Gazette publication date. Check the official notification!",
+  "whatsapp": "*CBDT Notification 161/2026* (4 Dec 2026)\n\nRule 75 substituted. Non-residents claiming treaty relief under s.159 must file *Form 41* (investments on/after 1 Apr 2017 and other income) or *Form 41A* (before 1 Apr 2017) with annexures. Effective from Gazette publication.",
+  "hashtags": [
+   "#IncomeTax",
+   "#CBDT",
+   "#DTAA",
+   "#InternationalTax",
+   "#NonResidents",
+   "#TaxUpdate"
+  ]
+ },
+ "id": "20261208-6e8b2228550f",
+ "created_at": "2026-12-08T02:26:09+00:00",
+ "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-161-2026.pdf",
+ "source_title": "CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, vide Notifi",
+ "source_domain": "incometax.gov.in",
+ "source_type": "official"
+}
