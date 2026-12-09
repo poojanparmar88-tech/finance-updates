@@ -1,5 +1,41 @@
 [
  {
+  "id": "20261209-b8f150264e40",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Delhi HC: VAT cannot be levied on service component of catering contract",
+  "reference": "Graviss Hospitality Ltd v. Commissioner Trade Taxes Delhi, VAT Appeal 8/2022, Delhi High Court (DB), decided 30.11.2026",
+  "issued_on": "2026-11-30",
+  "created_at": "2026-12-09T00:55:06+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261209-142d6d32bbf7",
+  "regulator": "High Court",
+  "category": "Judgment",
+  "headline": "Telangana HC: JAO can complete partly set-aside s.263 assessment; faceless route not mandatory",
+  "reference": "Paradigm Corporation Private Limited v. Deputy Commissioner of Income Tax, Telangana High Court, W.P. No. 39381 of 2026",
+  "issued_on": "2026-12-05",
+  "created_at": "2026-12-09T00:54:39+00:00",
+  "format": "summary",
+  "source_domain": "indiankanoon.org",
+  "source_type": "judgment"
+ },
+ {
+  "id": "20261209-bca372589255",
+  "regulator": "MCA",
+  "category": "Press Release",
+  "headline": "MCA working to finalise amended IBC rules; CIIRP reportedly first in line",
+  "reference": "",
+  "issued_on": "2026-12-08",
+  "created_at": "2026-12-09T00:54:14+00:00",
+  "format": "summary",
+  "source_domain": "news.google.com",
+  "source_type": "news"
+ },
+ {
   "id": "20261208-9dcbba99b6d3",
   "regulator": "RBI",
   "category": "Press Release",

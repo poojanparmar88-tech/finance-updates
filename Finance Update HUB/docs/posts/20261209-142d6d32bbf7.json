@@ -1,0 +1,43 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Telangana HC: JAO can complete partly set-aside s.263 assessment; faceless route not mandatory",
+ "reference": "Paradigm Corporation Private Limited v. Deputy Commissioner of Income Tax, Telangana High Court, W.P. No. 39381 of 2026",
+ "issued_on": "2026-12-05",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: whether an assessment under s.143(3) r/w s.263 by the Jurisdictional AO, not a faceless unit, is without jurisdiction, justifying a writ despite statutory appeal.",
+  "Held: the s.263 order only partly set aside the assessment on two issues needing verification, so CBDT Guidelines (No.3) of 08.12.2020 let the JAO complete it.",
+  "Court noted s.144B(2) empowers the Board to specify cases outside faceless assessment; the guidelines were not challenged as ultra vires.",
+  "No prejudice was shown from the JAO passing the order; the writ was dismissed with no costs, leaving the petitioner to its statutory appeal and pending ITAT appeal against the s.263 order."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Assessees facing assessments after partial set-aside under s.263 or s.264, and tax professionals handling such matters and writ remedies.",
+ "action_required": "Challenge such orders through the statutory appeal route and review the order's actual scope, as a writ on faceless-jurisdiction grounds alone may not succeed without prejudice.",
+ "social": {
+  "linkedin": "Telangana High Court on faceless assessment after s.263 revision.\n\nIn Paradigm Corporation Private Limited v. DCIT (W.P. No. 39381 of 2026, decided 5 December 2026), the petitioner challenged an AY 2022-23 assessment order under s.143(3) r/w s.263 and the consequential s.156 demand, saying it was passed by the Jurisdictional Assessing Officer and not under the faceless scheme of s.144B.\n\nThe Court dismissed the writ. The s.263 order set aside the assessment only on two identified issues, requiring verification. It was a partial remand, not a de novo assessment.\n\nUnder CBDT Guidelines (No.3) dated 08.12.2020, such partly set-aside cases are completed by the JAO. The Court noted that s.144B(2) empowers the Board to specify cases outside faceless assessment, that the guidelines were not challenged, and that no prejudice was shown.\n\nThe petitioner was left to its statutory appeal and its pending ITAT appeal against the s.263 order.\n\nTakeaway: read the scope of the s.263 direction carefully before choosing the remedy.\n\nPlease verify with the official judgment before relying on this summary.",
+  "x": "Telangana HC: JAO can complete a partly set-aside s.263 assessment under CBDT Guidelines of 08.12.2020; faceless route not mandatory. Writ in Paradigm Corporation dismissed; statutory appeal remains. Read more.",
+  "instagram": "⚖️ Telangana High Court update!\n\nCan the Jurisdictional AO pass an assessment after a s.263 revision, or must it be faceless? 🤔\n\nIn Paradigm Corporation v. DCIT, the Court said: if the s.263 order only partly sets aside the assessment for verification, the JAO can complete it under CBDT Guidelines dated 08.12.2020. ✅\n\nThe writ was dismissed, and the company was told to use its statutory appeal. 📄\n\nTakeaway: check the scope of the s.263 order before heading to the High Court.\n\nAlways verify with the official judgment. 🔍",
+  "whatsapp": "*Telangana HC: Paradigm Corporation v. DCIT (5 Dec 2026)*\nPartly set-aside s.263 assessments (verification on identified issues) can be completed by the JAO under CBDT Guidelines of 08.12.2020; a faceless assessment is not mandatory. Writ dismissed; statutory appeal remains. Please verify with the official judgment.",
+  "hashtags": [
+   "#IncomeTax",
+   "#TelanganaHighCourt",
+   "#Section263",
+   "#FacelessAssessment",
+   "#CBDT",
+   "#TaxLitigation",
+   "#WritPetition"
+  ]
+ },
+ "id": "20261209-142d6d32bbf7",
+ "created_at": "2026-12-09T00:54:39+00:00",
+ "source_url": "https://indiankanoon.org/doc/25412756/",
+ "source_title": "Paradigm Corporation Private Limited vs Deputy Commissioner Of Income Tax on 5 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}

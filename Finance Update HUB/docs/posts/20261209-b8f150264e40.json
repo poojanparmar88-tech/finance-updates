@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Delhi HC: VAT cannot be levied on service component of catering contract",
+ "reference": "Graviss Hospitality Ltd v. Commissioner Trade Taxes Delhi, VAT Appeal 8/2022, Delhi High Court (DB), decided 30.11.2026",
+ "issued_on": "2026-11-30",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: whether Delhi VAT can be levied on the entire value of a catering contract when VAT and service tax were already paid on goods and service parts respectively.",
+  "Held: Article 366(29A)(f) permits VAT only on the goods component; the service component cannot be taxed. Demand on the service portion was set aside.",
+  "The 'predominant nature' test does not apply to catering contracts after the 46th Amendment; sale and service must be separated.",
+  "No mechanism in the DVAT Act or Rules fixes the goods component for catering, so the assessing authority could not reject the assessee's bifurcation without basis.",
+  "The Tribunal erred in relying on the Seasons Catering determination order, which did not consider Article 366(29A)."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Caterers and hospitality businesses, and state VAT authorities assessing composite catering contracts, especially for pre-GST periods.",
+ "action_required": "Caterers with pending VAT demands on the full catering value should review their bifurcation records and consider relying on this ruling in appeals or objections.",
+ "social": {
+  "linkedin": "Delhi High Court on VAT on catering contracts\n\nIn Graviss Hospitality Ltd v. Commissioner Trade Taxes Delhi (VAT Appeal 8/2022, decided 30.11.2026), a Division Bench held that VAT cannot be levied on the entire value of a catering contract.\n\nThe appellant had bifurcated a Commonwealth Games catering invoice 50:50 into food supply and services, paying VAT and service tax respectively. The department taxed the whole amount under DVAT.\n\nKey takeaways:\n- Article 366(29A)(f) allows VAT only on the goods (food) component.\n- The 'predominant nature' test does not apply to catering after the 46th Amendment.\n- The DVAT Act and Rules contain no mechanism to determine the goods component in catering, so the assessing authority had no basis to reject the assessee's bifurcation.\n- The Tribunal's reliance on the Seasons Catering determination order was held erroneous.\n- The demand on the service portion was set aside.\n\nThe ruling is useful for pending pre-GST VAT disputes involving composite catering contracts.\n\nPlease verify with the official judgment before relying on it.",
+  "x": "Delhi HC in Graviss Hospitality: VAT can be levied only on the goods component of a catering contract, not the service portion. Demand on service value set aside. Read more.",
+  "instagram": "🍽️ Catering contract and VAT: Delhi HC clarifies!\n\nIn Graviss Hospitality Ltd v. Commissioner Trade Taxes Delhi, the court held:\n\n✅ VAT applies only to the food (goods) part\n❌ Not on the service part of a catering bill\n⚖️ 'Predominant nature' test doesn't apply post 46th Amendment\n📌 Tax officers can't reject the bifurcation without basis\n\nGood news for caterers with old VAT demands on the full invoice value. 👏\n\nCheck the full judgment for details.",
+  "whatsapp": "*Delhi HC: VAT only on goods part of catering*\n\nIn Graviss Hospitality Ltd v. Commissioner Trade Taxes (30.11.2026), the court held VAT cannot be levied on the service component of a catering contract under Art. 366(29A)(f). Demand on the service portion set aside. Verify with the official judgment.",
+  "hashtags": [
+   "#DelhiHighCourt",
+   "#VAT",
+   "#DVAT",
+   "#CateringContract",
+   "#IndirectTax",
+   "#TaxJudgment",
+   "#Article366"
+  ]
+ },
+ "id": "20261209-b8f150264e40",
+ "created_at": "2026-12-09T00:55:06+00:00",
+ "source_url": "https://indiankanoon.org/doc/171862923/",
+ "source_title": "Graviss Hospitality Ltd vs Commissioner Trade Taxes Delhi on 30 November, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}
