@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Bombay HC quashes s.148 reassessment notice issued with approval of wrong authority under s.151",
+ "reference": "Vijay Bhupatrai Mehta vs Income Tax Officer Ward 19(3)(1) & Ors., Bombay High Court, Writ Petition No. 5474 of 2024, order dated 4 December 2026",
+ "issued_on": "2026-12-04",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: Was the s.148 notice for AY 2017-18 valid when approval came from the PCIT instead of the authority specified in s.151(ii)?",
+  "Held: The notice was issued beyond three years from the end of the AY, so approval of the PCCIT/CCIT under s.151(ii) was needed; PCIT approval was wrong.",
+  "The court relied on Union of India vs Rajeev Bansal (SC) and its own ruling in Ramesh Bachulal Mehta; wrong sanction vitiates jurisdiction.",
+  "The s.148A(d) order, the s.148 notice and all consequential proceedings were quashed; the revenue's alternate-remedy plea under s.246A did not prevail.",
+  "Impact: Reassessment notices issued with approval from a lower authority than s.151 prescribes are open to challenge by writ."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Assessees facing reassessment notices under s.148 for old assessment years, and Income Tax officers who issue them.",
+ "action_required": "Check the s.151 approval authority recorded in each s.148 notice and s.148A(d) order, and raise the defect in objections or a writ where it is wrong.",
+ "social": {
+  "linkedin": "Bombay High Court quashes a reassessment notice issued with sanction from the wrong authority.\n\nIn Vijay Bhupatrai Mehta vs ITO (WP No. 5474 of 2024, order dated 4 December 2026), the petitioner challenged a s.148 notice dated 30 July 2022 for AY 2017-18.\n\nThe notice was issued more than three years after the end of the assessment year, but approval was taken from the Principal Commissioner of Income Tax. Under s.151(ii), the Principal Chief Commissioner or Chief Commissioner (or the DG equivalents) had to grant it.\n\nRelying on the Supreme Court's decision in Union of India vs Rajeev Bansal, the Court held that this defect vitiates jurisdiction. The s.148A(d) order, the s.148 notice and all consequential proceedings were set aside. The Court did not accept the revenue's argument that the assessee should use the alternate remedy under s.246A.\n\nPractical takeaway: verify the approving authority in every reassessment notice, especially for older assessment years. A wrong sanction can be a strong ground to challenge.\n\nPlease verify with the official source and the full text of the order before relying on it.",
+  "x": "Bombay HC quashes s.148 notice for AY 2017-18: approval taken from PCIT instead of the s.151(ii) authority (PCCIT/CCIT). Follows Rajeev Bansal (SC). Vijay Bhupatrai Mehta vs ITO. Read more.",
+  "instagram": "⚖️ Reassessment notice struck down!\n\nBombay High Court has quashed a s.148 notice for AY 2017-18 in Vijay Bhupatrai Mehta vs ITO.\n\n📌 The notice came after 3 years from the end of the AY\n📌 Approval was taken from the PCIT\n📌 But s.151(ii) needs the PCCIT/CCIT\n\nResult: the s.148A(d) order, the notice and all follow-up proceedings were set aside ✅\n\nIf you've received an old reassessment notice, check who approved it! 🔍",
+  "whatsapp": "*Bombay HC: wrong sanction kills reassessment notice*\n\nIn Vijay Bhupatrai Mehta vs ITO (4 Dec 2026), the s.148 notice for AY 2017-18 was quashed. It was issued after 3 years, but approval came from the PCIT, not the PCCIT/CCIT as s.151(ii) requires. Check the approval authority in your reassessment notices.",
+  "hashtags": [
+   "#IncomeTax",
+   "#BombayHighCourt",
+   "#Reassessment",
+   "#Section148",
+   "#Section151",
+   "#TaxLitigation",
+   "#CBDT"
+  ]
+ },
+ "id": "20261209-7bc68ba2c4af",
+ "created_at": "2026-12-09T15:12:38+00:00",
+ "source_url": "https://indiankanoon.org/doc/153655600/",
+ "source_title": "Vijay Bhupatrai Mehta vs Income Tax Officer Ward 19 3 1 on 4 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}

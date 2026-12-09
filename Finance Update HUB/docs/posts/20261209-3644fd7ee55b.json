@@ -1,0 +1,44 @@
+{
+ "relevant": true,
+ "regulator": "High Court",
+ "category": "Judgment",
+ "headline": "Delhi HC: Fresh assessment after ITAT remand is bound by 9-month limit under S.153(3)",
+ "reference": "Pr. Commissioner of Income Tax (Central)-3 v. Teras Hotels and Resorts Pvt Ltd (earlier ACCIL Hotels and Resorts Pvt Ltd) & Ors., ITA 992/2026 etc., Delhi High Court, 4 December 2026",
+ "issued_on": "2026-12-04",
+ "effective_from": "",
+ "format": "summary",
+ "summary_points": [
+  "Issue: whether fresh assessments after an ITAT remand are governed by the 9-month limit in S.153(3) or the 12-month limit in S.153(6) of the Income Tax Act.",
+  "Held: where ITAT set aside assessments for fresh verification of money trail after hearing, S.153(3) applies, not S.153(6).",
+  "Court did not decide the start date of limitation, but, applying Surender Kumar and Odeon, treated receipt by the Departmental Representative as the relevant date.",
+  "Fresh orders dated 23.04.2021 were thus time-barred; ITAT's quashing was upheld and all eight Revenue appeals under S.260A were dismissed.",
+  "Impact: Revenue must complete remand-based fresh assessments within 9 months, reckoned from receipt of the ITAT order by the CIT-DR."
+ ],
+ "table": {
+  "columns": [],
+  "rows": []
+ },
+ "who_is_affected": "Assessing Officers, the Revenue and assessees facing fresh assessments after ITAT set-aside or remand orders, particularly in search assessments under S.153A.",
+ "action_required": "Check limitation dates for remand-based assessments, counting nine months under S.153(3) from the CIT-DR's receipt of the ITAT order, and raise limitation as a preliminary objection where it is breached.",
+ "social": {
+  "linkedin": "Delhi High Court on limitation for fresh assessments after ITAT remand.\n\nIn Pr. CIT (Central)-3 v. Teras Hotels and Resorts Pvt Ltd & Ors. (ITA 992/2026 etc.), decided on 4 December 2026, the Court dismissed eight Revenue appeals under Section 260A.\n\nThe ITAT had remanded 32 appeals of the ACCIL Group for proper verification of the money trail behind share capital and unsecured loans. Fresh assessments were passed on 23.04.2021.\n\nThe key question was whether the 9-month limit under Section 153(3) or the 12-month limit under Section 153(6) applies. The Court held that Section 153(3) applies, since the ITAT set aside the assessments for fresh verification after a hearing.\n\nThe Court did not rule on when limitation starts, but, applying Surender Kumar and Odeon, treated the date the Departmental Representative received the ITAT order as the relevant date.\n\nThe fresh assessments were therefore barred by limitation and the ITAT's quashing was upheld.\n\nPractical takeaway: track limitation carefully on remand assessments and the date of receipt of ITAT orders.\n\nPlease verify the details against the official judgment before acting.",
+  "x": "Delhi HC: fresh assessments after ITAT remand for verification are subject to the 9-month limit under S.153(3), not S.153(6). Revenue's 8 appeals (Teras Hotels/ACCIL Group) dismissed. Read more.",
+  "instagram": "⚖️ Delhi High Court on assessment limitation\n\nAfter the ITAT sends a case back for fresh verification, how long does the Assessing Officer have?\n\n✅ Delhi HC says: 9 months under Section 153(3), not 12 months under Section 153(6)\n✅ The Departmental Representative's receipt of the ITAT order was treated as the relevant date\n✅ Fresh orders of 23.04.2021 held time-barred\n✅ Revenue's 8 appeals dismissed\n\n📌 Tip: track remand timelines closely!\n\nCheck the full judgment before relying on it.",
+  "whatsapp": "*Delhi HC on limitation after ITAT remand*\n\nIn Pr. CIT v. Teras Hotels & Resorts (ITA 992/2026 etc., 4 Dec 2026), the Court held that fresh assessments after a remand for verification must be completed within *9 months under S.153(3)*, not 12 months under S.153(6). The 23.04.2021 orders were time-barred and Revenue's appeals were dismissed.",
+  "hashtags": [
+   "#IncomeTax",
+   "#DelhiHighCourt",
+   "#Section153",
+   "#Limitation",
+   "#ITAT",
+   "#TaxLitigation",
+   "#Section153A"
+  ]
+ },
+ "id": "20261209-3644fd7ee55b",
+ "created_at": "2026-12-09T15:12:26+00:00",
+ "source_url": "https://indiankanoon.org/doc/42142749/",
+ "source_title": "Pr. Commissioner Of Income Tax ... vs Teras Hotels And Resorts Pvt Ltd Earlier ... on 4 December, 2026",
+ "source_domain": "indiankanoon.org",
+ "source_type": "judgment"
+}
